@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Layout-Gedächtnis",
+  "version": "1.3.2",
+  "description": "Merkt sich jedes Layout, das im Spiel einmal geladen war. Liest nur mit und speichert nur auf diesem Rechner.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2nEuOfFUvyrdt4Wdt6TmTmBeCj91JpiVGzm7o6hgpdxIjBNain+hDbnj79WeADuyYeaZUX+qMUy5z9kjZw0RYl2J8m3y2wSS5cswR/cb2cMcNG9ChwST4/Pa6F6IPJVWgSZnILK9kILBelBBNzoZRBbeSOhC6HejNCQJb3ipdXWqHB0vX/URCEyZ/u6xeEDA90RxQI0jiT8guo7vkl0NZm4/R/iwEOEOWNQYCF8YC99BmbLFmQAM4iahqJv1xq5ZfOn7UcegatpcJv0BRLkhX4wa2wT1hGJ9jHP5LU/+GOv1tzdnmlyrJDB3oHBuKPd3x78JTvCjP9U9yCqTQ/PzKwIDAQAB",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "unlimitedStorage"],
+  "content_scripts": [
+    { "matches": ["https://*.alliances.commandandconquer.com/*/index.aspx*"], "js": ["speicher.js"], "run_at": "document_start" },
+    { "matches": ["https://*.alliances.commandandconquer.com/*/index.aspx*"], "js": ["spiel.js"], "run_at": "document_idle", "world": "MAIN" }
+  ]
+}

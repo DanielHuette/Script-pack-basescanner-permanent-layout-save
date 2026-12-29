@@ -1,0 +1,41 @@
+Layout-Gedächtnis 1.3.2 (eigene Ergänzung, unabhängig vom SoO-Pack)
+
+EINBAUEN
+1. In Chrome chrome://extensions öffnen und oben rechts den Entwicklermodus einschalten.
+2. "Entpackte Erweiterung laden" anklicken und diesen Ordner auswählen.
+3. Das Spiel neu laden. Den Basescanner öffnen: Dort steht der Knopf "Layout-Gedächtnis".
+   Ohne Basescanner erscheint nach etwa 40 Sekunden links unten der Knopf "Layouts".
+Den Ordner danach nicht löschen oder verschieben, Chrome lädt die Erweiterung von hier.
+
+NEUE FASSUNG ÜBERNEHMEN
+chrome://extensions öffnen, bei "Layout-Gedächtnis" auf den runden Pfeil klicken, Spiel neu laden.
+Die Erweiterung NICHT entfernen, sonst sind die gemerkten Layouts weg.
+
+IM BASESCANNER
+"Layout-Gedächtnis" zeigt statt der Scanliste die gemerkten Layouts, "Zurück zum Scan" wechselt zurück.
+Zeile anklicken: Layout ansehen. Doppelklick: Stelle auf der Weltkarte zeigen. "Als Bilder": alle nebeneinander.
+Basis und Layoutauswahl (7/5, 6/6, 5/7) des Scanners gelten auch hier. "Leer" kennt das Spiel nur für
+Gebiete, die gerade geladen sind. Die Dateien des Scanners werden nicht verändert.
+
+GRÖSSERER UMKREIS
+Die Auswahl der Kommandopunkte im Scanner geht jetzt bis 310, das sind rund 100 Felder.
+Ab 50 rückt die Karte vor dem Scan kurz über die fehlenden Kartenteile und kehrt zur Basis zurück.
+Der Scan läuft im Takt des Scanners. Neben "Layout-Gedächtnis" steht, wie lange es noch dauert.
+Das Spiel muss dabei im Vordergrund bleiben, sonst bremst Chrome. Angreifen geht weiterhin nur in normaler Reichweite.
+Die Spalte "Basis errichten möglich" ist für weit entfernte Stellen nicht verlässlich.
+
+GESPEICHERTE ZIELE AUF DER KARTE
+Lager und Basen, für die im Simulator TACS eine Aufstellung gespeichert ist, werden auf der Weltkarte gelb:
+das Lager selbst und sein Namensschild. Es ist egal, welche eigene Basis gerade gewählt ist.
+Aus- und einschalten: in TACS unter Optionen "Gespeicherte Ziele auf der Karte markieren".
+
+WAS SIE TUT
+Sie merkt sich das Layout jedes Lagers, Vorpostens und jeder Basis der Vergessenen,
+sobald das Spiel es geladen hat: beim Scannen oder beim Anklicken.
+Sie schickt nichts an den Spielserver und führt keine Aktionen im Spiel aus.
+Die Daten bleiben auf diesem Rechner, getrennt nach Welt.
+
+ERHALTEN BLEIBEN DIE DATEN BEI
+Neustart von Spiel, Chrome oder Rechner, Ausschalten der Erweiterung, Löschen der Website-Daten.
+WEG SIND SIE, wenn die Erweiterung in Chrome entfernt wird. Vorher "Sichern" benutzen.
+"Einlesen" ergänzt vorhandene Daten, auch solche von Mitspielern derselben Welt.

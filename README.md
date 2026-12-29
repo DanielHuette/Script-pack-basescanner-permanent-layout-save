@@ -1,0 +1,789 @@
+# Tiberium Alliances: Guide + Layout Memory
+
+**[English](#en) · [Deutsch](#de) · [Français](#fr)**
+
+**Download: [ZIP](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip)**
+
+<a name="en"></a>
+
+# English
+
+- [The extension](#en-ext)
+- [The scripts](#en-scripts)
+- [The guide](#en-guide)
+
+<a name="en-ext"></a>
+
+## The extension: Layout Memory
+
+A small Chrome extension that works alongside the SoO Script Pack.
+
+- **See your saved targets:** camps, outposts and bases for which you saved a setup in TACS turn yellow on the world map. Everything without colour is new, or you have not looked at it yet.
+- **Remember layouts:** the base scanner gets a button called "Layout-Gedächtnis" (layout memory). It lists every layout your game has loaded before, even if nothing stands there any more. This survives restarts.
+
+The buttons of the extension are in German.
+
+**Installation**
+
+1. Download the [ZIP](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) and unpack it.
+2. Open `chrome://extensions` in Chrome and switch on developer mode at the top right.
+3. Click "Load unpacked" and choose the folder `Layout-Gedaechtnis`.
+4. Reload the game.
+
+Do not delete or move the folder afterwards, Chrome loads the extension from there. The yellow marking needs TACS, the layout list needs the base scanner. Both are in the script pack below.
+
+**What it does and does not do:** it only reads what the game has already loaded. It starts no attacks and builds nothing. When you scan a very large area it moves the map so that the game loads the missing parts. Your data stays on your computer. If you remove the extension from Chrome, the saved layouts are gone, so use "Sichern" (backup) first. Use at your own risk. This is a fan project and has nothing to do with EA.
+
+<a name="en-scripts"></a>
+
+## The scripts
+
+The [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) is a ready-made extension that contains most of the well-known scripts. After installing it you can tick them one by one. I use these:
+
+| Script | What it is good for |
+|---|---|
+| TACS | The simulator. Shows result, loot and repair time before you attack. |
+| Basescanner AIO | Lists targets and layouts around you. Also helps to find a good spot for your next base. |
+| MaelstromTools | Shows, among other things, how long until your next MCV. |
+| Available Loot Summary | Shows the loot of a target when you click it, also per command point. |
+| CnCTAOpt button | Opens a base directly in the planner. |
+| Coordinates button | Pastes the coordinates of a target into the chat. |
+
+Please leave everything switched off that acts on its own, for example automatic repairing or collecting. That can break EA's rules. "Base Share" sends data about you to another website, so I would leave that off too.
+
+<a name="en-guide"></a>
+
+## The guide: strong bases and clean fights
+
+Hello everyone,
+
+I wrote down what helped me most in this game. The game itself never tells you much of this, you have to find it out first. Pick what suits you and feel free to start with just one thing. Even small changes make a difference quickly.
+
+### The most important points
+
+- Main base: power and offense. Accumulators with 8 power plants around them.
+- Cash bases: tiberium and credits. One good 5-harvester silo, maybe one with 4, plus many refineries.
+- Do not simply shoot everything in range. First look at what it brings and what it costs.
+- Simulate a lot. That is how you develop an eye for what is worth it.
+- Lure defenders away instead of fighting your way through.
+- Attack close by, and if possible finish the target with a single attack (one-hit).
+- The next MCV (your next base) almost always comes first in research.
+
+### 1. How buildings help each other
+
+All 8 surrounding fields count, including the diagonal ones.
+
+- Accumulator: gets a bonus for every power plant touching it.
+- Power plant: gets a bonus for every crystal field next to it, and one as soon as it touches an accumulator.
+- Silo: gets a bonus for every harvester touching it.
+- Harvester: should touch at least one silo.
+- Refinery: gets a bonus for every tiberium field next to it, and one as soon as it touches a power plant.
+
+So a "5 silo" is a silo touching 5 harvesters. An "8 accumulator" has 8 power plants around it.
+
+### 2. The main base
+
+This is where you attack from. Upgrading units costs a lot of power besides crystal, so everything here is about power.
+
+What belongs in it:
+
+- 2 to 3 accumulators, ideally each with 8 power plants
+- Construction Yard and Command Center
+- Barracks (Nod: Hand of Nod), War Factory and Airfield, because they repair your army
+- more power plants or a few well-placed refineries on the remaining slots
+
+A trick that saves building slots: two accumulators can share power plants. That gives you two full 8 accumulators with 13 instead of 16 power plants (P = power plant, A = accumulator):
+
+```
+P P P P P
+P A P A P
+P P P P P
+```
+
+Upgrade the accumulators first, the power plants can stay much lower. In my base the two 8 accumulators are at level 21 right now and the power plants at 9 to 10.
+
+You can do without defense buildings here as long as nobody attacks you. On our world the Forgotten do not attack player bases. Defense HQ and Defense Facility take up two slots that could hold power plants. If a war is coming or enemy players are close, the defense of course goes back in.
+
+### 3. The cash bases
+
+These bases earn the credits and tiberium for everything else.
+
+- Silos: a few really good ones beat many average ones. One 5 silo is often enough, maybe plus a 4. If the fields allow it, one 5 and two 4s work as well.
+- Why: for the same cost, a 5 silo brings two and a half times as much as a 2 silo. A silo with only 2 or 3 harvesters usually takes the place of a refinery.
+- Harvesters: first on the tiberium fields next to the silo. Much of your crystal comes from attacks.
+- Refineries: on the free slots with as many tiberium fields as possible next to them and one power plant as a neighbour. Credits are often what holds up the next base, so build plenty.
+- Power: one accumulator is enough, and 7 power plants will do here.
+- Keep the Command Center low and leave out Barracks, War Factory and Airfield. You attack from the main base anyway.
+
+My own cash base with 32 building slots as an example: one 5 silo, 6 harvesters, one accumulator with 7 power plants, 2 more power plants between the refineries, and 14 refineries.
+
+### 4. Rebuilding without stress
+
+1. Decide what the base should be: main base or cash base.
+2. Look at the fields. Where does a free slot touch the most tiberium fields? That is where the silo goes. Where is room for a full ring of 8 power plants? That is where the accumulator goes.
+3. Move first, demolish second. Demolishing returns about 90 % of the cost.
+4. Spend your stock before you demolish silos or accumulators, because resources can be lost along with the storage.
+5. Put the Construction Yard, Command Center and army buildings at the edge. They need no neighbours and may not stand directly next to each other anyway.
+6. After that, collect your packages regularly and do not leave anything lying in a full storage.
+
+With CnCTAOpt you can plan a base beforehand without breaking anything.
+
+### 5. Research order
+
+GDI:
+
+1. Pitbull and Missile Squad
+2. Predator
+3. Firehawk, as early as possible
+4. MCV for base 2
+5. Zone Trooper
+6. MCV for base 3
+7. Orca
+8. then Juggernaut, Mammoth and Kodiak
+
+Nod:
+
+1. Militant Rocket Squad
+2. Black Hand
+3. Vertigo, as early as possible
+4. MCV for base 2
+5. Scorpion
+6. MCV for base 3
+7. Cobra
+8. then Specter, Avatar and Salamander
+
+A few thoughts on this:
+
+- Firehawk and Vertigo are so valuable early because they take buildings apart from the air.
+- As soon as the next MCV is within reach, save up for it. Base 3 costs 12M credits and 9.5M research points, for example. One more base earns every day, one more unit does not.
+- Research defense and support weapons only when you really need them.
+- Among the later upgrades, Nano Tech for Firehawk and Vertigo is worth getting early: 25 % less repair time.
+
+### 6. Choose your targets, do not just shoot
+
+You see a camp in range and hit the button, we have all done it. But then the command points (CP) and the repair time are gone, and the better target next to it is out of reach. You only get about 10 CP per hour. So ask yourself four quick questions before every attack:
+
+- What do I need right now: crystal, credits, tiberium or research points?
+- Does this target bring enough of it for the CP it costs?
+- Can I do it in one attack?
+- How much repair time will it cost me?
+
+A few numbers:
+
+- An attack costs 10 CP plus 1 CP per field in your own territory. In foreign territory it is 3 CP per field.
+- A good rule of thumb: no more than about 16 CP per attack. That is 6 fields in your own or 2 fields in foreign territory.
+- Two attacks on the same target halve the yield per CP, three cut it to a third. An example from my map: a level 19 outpost brings about 31,500 crystal per CP as a one-hit, but only about 15,800 with two attacks.
+- Outposts are better defended than camps, but they also bring more.
+- If nothing suits you, move your base or wait a little. A bad target costs more in the end.
+
+### 7. Fighting: lure instead of brute force
+
+This is where most of the potential is, and it is the most fun.
+
+The basic idea: when the Construction Yard falls, the whole target is destroyed. So you do not have to beat everything, you only need a clear path to it.
+
+What to know about defenders:
+
+- Mobile defenders (infantry and vehicles) react to units they are strong against and change lanes for them.
+- Turrets and walls stay where they are. Go around them or take them out on purpose.
+
+How to do it:
+
+1. Find the Construction Yard and the lane with the least in the way.
+2. See which mobile defenders disturb that lane.
+3. Put a cheap unit as bait in wave 1 on another lane, one that exactly these defenders will go for.
+4. Send your main force through the cleared lane in wave 2 or 3. Each wave starts 10 seconds later, which gives the bait time.
+5. Sturdy units in front, the ones with high damage behind them.
+6. Send what fits: anti-infantry against infantry, anti-tank against vehicles, rockets and bombers against buildings.
+7. Ammunition is limited in the building area. Every building in front of the Construction Yard costs shots, so pick a lane with little in front of it.
+
+### 8. Simulate a lot, so you develop an eye for it
+
+Simulating costs nothing, no CP and no repair time. Make use of that, even on targets you do not attack in the end. At first you try a lot of things. After a while you see as soon as you open a target whether it can be done, where the path is and which defenders have to go. You only get that eye through practice, and later it saves you time every day.
+
+- The first setup is almost never the best. 10 or 20 tries are completely normal.
+- Change only one thing at a time: one unit one lane over, or one wave later. Then simulate again and compare.
+- First find a way to destroy the Construction Yard. Then bring the repair time down.
+- Switch off units that contribute nothing to this fight. What does not take part does not need repairs.
+- Spread the losses: infantry, vehicles and aircraft each have their own repair time, and the longest one holds you up. TACS shows all three.
+- Repair before you attack. A unit at half health does only about half the damage.
+- If it still does not work in one attack after many tries, take another target. Use two attacks only if the target is really worth it. Then try to destroy the Defense Facility in the first one, so the defenders recover less in between.
+
+### 9. Keep the overview: save and mark targets
+
+If you simulate a lot, you quickly lose track and look at the same targets again and again. Saving helps:
+
+1. Click a target on the map and choose "Attack!". This only opens the setup, nothing is attacked yet.
+2. Arrange your units and simulate until it fits.
+3. The small TACS window appears on the left. Open the "Layouts" tab, enter a name and click "Save".
+4. "Load" brings the setup back later.
+
+It gets really handy when saved targets are also marked on the world map. TACS did not show that reliably for me, which is why the small extension at the top of this page exists. Every saved target turns yellow. Everything without colour is new or not checked yet, and you see at once when something new appears.
+
+Tip: also save targets you cannot beat and call them "too strong", for example. Then they are sorted out and you do not start from scratch every time.
+
+### 10. Forward together: two groups taking turns
+
+We play on a world with morale. The further a target is above your own offense level, the weaker your units fight. So simply rushing forward does not work, you have to grow in between. Alone that is hard work, as an alliance it goes really well.
+
+There are two jobs, and both matter:
+
+- Shooting bases at the front: this brings us closer to the centre and wins the Points of Interest (POI), whose bonuses help everyone. For the individual it is expensive, because it eats a lot of repair time and brings little.
+- Shooting outposts further back: this brings a lot for your command points and repair time if you do it as described above. This is where your army grows.
+
+It works best if we split into two groups:
+
+1. Group 1 goes to the front, clears bases and takes POIs.
+2. Meanwhile group 2 clears outpost areas of a suitable level behind them and farms there.
+3. Then we swap. Those who were at the front recover first in the cleared outpost areas. Those who farmed go to the front, rested and stronger.
+
+That way the expensive shooting is shared by everyone. Nobody wears themselves out alone at the front, and everybody gets a quiet phase to grow. If you have just been at the front, you did something for all of us and can take the best outposts with a clear conscience.
+
+A few agreements help:
+
+- Clear outpost areas generously, so that several people have room at the same time and nobody has to wait.
+- Watch the level: outposts appear around tunnel exits and are usually no more than 2 levels above or below the tunnel. For a tunnel to supply new ones, your base should be no more than 6 fields away and your offense level no more than 6 below the tunnel.
+- Prepare the next outpost area before the front group comes back, so no time is lost.
+- Write a short note in the chat: who is at the front, who is farming and when we swap. A good moment is when repair time gets short at the front.
+
+If you are new or still have a smaller army, start at the back and help with clearing. That moves all of us forward too.
+
+### 11. Building up your army
+
+- The Command Center decides how high your units can go and how many army points you have. It may well run ahead.
+- Better to raise a few unit types you use all the time than everything a little.
+- Bait units can stay low, they are repaired quickly.
+- Upgrade Barracks, War Factory and Airfield as well, because every level shortens the repair time. Start with the building whose units take longest.
+
+### 12. A small checklist for today
+
+- Does every accumulator in my main base have 8 power plants, and at least 7 in the cash bases?
+- Does my best silo touch 4 or 5 harvesters?
+- Are there silos with only 2 or 3 harvesters that could become a refinery?
+- Do I really need my defense buildings right now?
+- Did I simulate several setups before my last attack?
+- Are the targets I already know saved and marked?
+
+If you are unsure, just write to me. We can look at your base together, two people often see more. Have fun experimenting!
+
+<a name="de"></a>
+
+# Deutsch
+
+- [Die Erweiterung](#de-ext)
+- [Die Skripte](#de-skripte)
+- [Der Guide](#de-guide)
+
+<a name="de-ext"></a>
+
+## Die Erweiterung: Layout-Gedächtnis
+
+Eine kleine Chrome-Erweiterung als Ergänzung zum SoO Script Pack.
+
+- **Gespeicherte Ziele sehen:** Lager, Vorposten und Basen, für die ihr in TACS eine Aufstellung gespeichert habt, werden auf der Weltkarte gelb. Alles ohne Farbe ist neu oder noch nicht angeschaut.
+- **Layouts merken:** Im Basescanner gibt es den Knopf „Layout-Gedächtnis“. Er zeigt alle Layouts, die euer Spiel schon einmal geladen hatte, auch wenn dort nichts mehr steht. Das übersteht auch Neustarts.
+
+**Einbauen**
+
+1. Das [ZIP](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) herunterladen und entpacken.
+2. In Chrome `chrome://extensions` öffnen und oben rechts den Entwicklermodus einschalten.
+3. „Entpackte Erweiterung laden“ anklicken und den Ordner `Layout-Gedaechtnis` auswählen.
+4. Das Spiel neu laden.
+
+Den Ordner danach nicht löschen oder verschieben, Chrome lädt die Erweiterung von dort. Für die gelbe Markierung braucht ihr TACS, für die Layoutliste den Basescanner. Beide stecken im Script Pack weiter unten.
+
+**Was sie tut und was nicht:** Sie liest nur mit, was das Spiel ohnehin geladen hat. Sie startet keine Angriffe und baut nichts. Beim Scannen über einen sehr großen Umkreis bewegt sie die Karte, damit das Spiel die fehlenden Teile lädt. Eure Daten bleiben auf eurem Rechner. Wer die Erweiterung aus Chrome entfernt, verliert die gemerkten Layouts, also vorher „Sichern“ benutzen. Nutzung auf eigene Verantwortung. Das hier ist ein Fanprojekt und hat nichts mit EA zu tun.
+
+<a name="de-skripte"></a>
+
+## Die Skripte
+
+Das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) ist eine fertige Erweiterung, in der die meisten bekannten Skripte schon drin sind. Nach dem Installieren könnt ihr sie einzeln anhaken. Diese hier nutze ich:
+
+| Skript | Wofür es gut ist |
+|---|---|
+| TACS | Der Simulator. Zeigt vor dem Angriff Ergebnis, Beute und Reparaturzeit. |
+| Basescanner AIO | Listet Ziele und Layouts in der Umgebung auf. Hilft auch bei der Suche nach einem guten Platz für die nächste Basis. |
+| MaelstromTools | Zeigt unter anderem, wie lange es noch bis zum nächsten MCV dauert. |
+| Available Loot Summary | Zeigt beim Anklicken eines Ziels die Beute, auch umgerechnet je Kommandopunkt. |
+| CnCTAOpt-Knopf | Öffnet eine Basis direkt im Planer. |
+| Koordinaten-Knopf | Fügt die Koordinaten eines Ziels in den Chat ein. |
+
+Lasst bitte alles aus, was von allein handelt, zum Beispiel automatisches Reparieren oder Einsammeln. Das kann gegen die Spielregeln von EA verstoßen. „Base Share“ schickt Daten von euch an eine fremde Seite, das würde ich ebenfalls auslassen.
+
+<a name="de-guide"></a>
+
+## Der Guide: starke Basen und saubere Kämpfe
+
+Hallo zusammen,
+
+ich habe euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. Vieles davon sagt einem das Spiel nirgends, das muss man erst einmal herausfinden. Pickt euch raus, was zu euch passt, und fangt ruhig mit einer einzigen Sache an. Schon kleine Umbauten merkt man schnell.
+
+### Das Wichtigste in Kürze
+
+- Hauptbasis: Strom und Angriff. Akkus mit 8 Kraftwerken drumherum.
+- Cash-Basen: Tiberium und Credits. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
+- Nicht einfach alles schießen, was in Reichweite ist. Erst schauen, was es bringt und was es kostet.
+- Viel simulieren. Damit bekommt ihr ein Auge dafür, was sich lohnt.
+- Verteidiger weglocken, statt sich durchzuprügeln.
+- Nah schießen und möglichst mit einem einzigen Angriff fertig werden (One-Hit).
+- Das nächste MCV (die nächste Basis) hat bei der Forschung fast immer Vorrang.
+
+### 1. Wie sich Gebäude gegenseitig helfen
+
+Es zählen immer alle 8 Felder rundherum, auch die schrägen.
+
+- Akku: bekommt einen Bonus für jedes Kraftwerk, das ihn berührt.
+- Kraftwerk: bekommt einen Bonus für jedes Kristallfeld daneben und einen, sobald es einen Akku berührt.
+- Silo: bekommt einen Bonus für jeden Sammler, der es berührt.
+- Sammler: möchte mindestens ein Silo berühren.
+- Raffinerie: bekommt einen Bonus für jedes Tiberiumfeld daneben und einen, sobald sie ein Kraftwerk berührt.
+
+Ein „5er-Silo“ ist also ein Silo, das 5 Sammler berührt. Ein „8er-Akku“ ist ein Akku mit 8 Kraftwerken drumherum.
+
+### 2. Die Hauptbasis
+
+Von hier aus greift ihr an. Einheiten aufzuwerten kostet neben Kristall viel Strom, deshalb dreht sich hier alles um Strom.
+
+Das gehört hinein:
+
+- 2 bis 3 Akkus, am besten jeder mit 8 Kraftwerken
+- Bauhof und Kommandozentrale
+- Kaserne (Nod: Hand von Nod), Kriegsfabrik und Flugfeld, denn die reparieren eure Armee
+- auf den übrigen Plätzen weitere Kraftwerke oder ein paar gut liegende Raffinerien
+
+Ein Trick, der Bauplätze spart: Zwei Akkus können sich Kraftwerke teilen. So bekommt ihr zwei volle 8er-Akkus mit 13 statt 16 Kraftwerken (K = Kraftwerk, A = Akku):
+
+```
+K K K K K
+K A K A K
+K K K K K
+```
+
+Beim Ausbauen zuerst die Akkus hochziehen, die Kraftwerke dürfen deutlich niedriger bleiben. Bei mir stehen die beiden 8er-Akkus gerade auf 21 und die Kraftwerke auf 9 bis 10.
+
+Verteidigungsgebäude könnt ihr euch hier sparen, solange euch niemand angreift. Die Vergessenen greifen auf unserer Welt keine Spielerbasen an. Verteidigungszentrale und Verteidigungseinrichtung belegen zwei Plätze, auf denen auch Kraftwerke stehen könnten. Sofern Krieg droht oder feindliche Spieler in der Nähe sind, gehört die Verteidigung natürlich wieder hinein.
+
+### 3. Die Cash-Basen
+
+Diese Basen verdienen das Geld und das Tiberium für alles andere.
+
+- Silos: Lieber wenige richtig gute als viele mittelmäßige. Ein 5er reicht oft, dazu eventuell ein 4er. Wenn die Felder es hergeben, gehen auch ein 5er und zwei 4er.
+- Warum das so ist: Bei gleichen Kosten bringt ein 5er-Silo zweieinhalbmal so viel wie ein 2er. Ein 2er- oder 3er-Silo nimmt meistens einer Raffinerie den Platz weg.
+- Sammler: zuerst auf die Tiberiumfelder, die am Silo liegen. Kristall kommt zum großen Teil aus den Angriffen.
+- Raffinerien: auf die freien Plätze mit möglichst vielen Tiberiumfeldern daneben und einem Kraftwerk als Nachbar. Credits sind oft der Engpass für die nächste Basis, also ruhig viele bauen.
+- Strom: Ein Akku reicht, hier genügen auch 7 Kraftwerke.
+- Kommandozentrale niedrig lassen, Kaserne, Fabrik und Flugfeld weglassen. Angegriffen wird ja aus der Hauptbasis.
+
+Als Beispiel meine eigene Cash-Basis mit 32 Bauplätzen: ein 5er-Silo, 6 Sammler, ein Akku mit 7 Kraftwerken, 2 weitere Kraftwerke zwischen den Raffinerien und 14 Raffinerien.
+
+### 4. So baut ihr ohne Stress um
+
+1. Entscheiden, was die Basis sein soll: Hauptbasis oder Cash-Basis.
+2. Die Felder anschauen: Wo berührt ein freier Platz die meisten Tiberiumfelder? Dort kommt das Silo hin. Wo ist Platz für einen vollen Ring aus 8 Kraftwerken? Dort kommt der Akku hin.
+3. Erst verschieben, dann abreißen. Beim Abreißen bekommt ihr rund 90 % der Kosten zurück.
+4. Vor dem Abriss von Silos oder Akkus die Vorräte ausgeben, weil mit dem Lagerplatz auch Rohstoffe verloren gehen können.
+5. Bauhof, Kommandozentrale und die Truppengebäude an den Rand setzen. Sie brauchen keine Nachbarn und dürfen ohnehin nicht direkt nebeneinander stehen.
+6. Danach regelmäßig Pakete einsammeln und nichts im vollen Lager liegen lassen.
+
+Mit CnCTAOpt könnt ihr eine Basis vorher durchplanen, ohne etwas kaputt zu machen.
+
+### 5. Forschungsreihenfolge
+
+GDI:
+
+1. Pitbull und Raketentrupp
+2. Predator
+3. Firehawk, so früh wie möglich
+4. MCV für die 2. Basis
+5. Zone Trooper
+6. MCV für die 3. Basis
+7. Orca
+8. danach Juggernaut, Mammut und Kodiak
+
+Nod:
+
+1. Raketenmilizen
+2. Black Hand
+3. Vertigo, so früh wie möglich
+4. MCV für die 2. Basis
+5. Skorpion
+6. MCV für die 3. Basis
+7. Cobra
+8. danach Specter, Avatar und Salamander
+
+Dazu ein paar Gedanken:
+
+- Firehawk und Vertigo sind früh so wertvoll, weil sie Gebäude aus der Luft zerlegen.
+- Sobald das nächste MCV in Reichweite ist, lieber darauf sparen. Die 3. Basis kostet zum Beispiel 12 Mio. Credits und 9,5 Mio. Forschungspunkte. Eine Basis mehr verdient jeden Tag mit, eine Einheit mehr nicht.
+- Verteidigung und Unterstützungswaffen erst erforschen, wenn ihr sie wirklich braucht.
+- Bei den späteren Aufrüstungen lohnt sich Nanotechnik für Firehawk und Vertigo früh: 25 % weniger Reparaturzeit.
+
+### 6. Nicht kopflos schießen: Ziele aussuchen
+
+Man sieht ein Lager in Reichweite und drückt drauf, das kennt wohl jeder. Nur sind danach die Kommandopunkte (KP) und die Reparaturzeit weg, und das bessere Ziel daneben geht nicht mehr. KP kommen nur etwa 10 pro Stunde dazu. Stellt euch deshalb vor jedem Angriff kurz vier Fragen:
+
+- Was brauche ich gerade: Kristall, Credits, Tiberium oder Forschungspunkte?
+- Bringt dieses Ziel davon genug für die KP, die es kostet?
+- Schaffe ich es mit einem Angriff?
+- Wie viel Reparaturzeit kostet es mich?
+
+Ein paar Zahlen dazu:
+
+- Ein Angriff kostet 10 KP plus 1 KP je Feld im eigenen Gebiet. In fremdem Gebiet sind es 3 KP je Feld.
+- Gute Faustregel: höchstens etwa 16 KP pro Angriff. Das sind 6 Felder im eigenen oder 2 Felder in fremdem Gebiet.
+- Zwei Angriffe auf dasselbe Ziel halbieren den Ertrag pro KP, drei dritteln ihn. Ein Beispiel von meiner Karte: Ein Vorposten auf Level 19 bringt beim One-Hit rund 31.500 Kristall je KP, mit zwei Angriffen nur noch rund 15.800.
+- Vorposten sind stärker verteidigt als Lager, bringen aber auch mehr.
+- Passt gerade nichts, zieht lieber mit der Basis um oder wartet kurz. Ein schlechtes Ziel kostet am Ende mehr.
+
+### 7. Kämpfen: ablenken statt durchprügeln
+
+Hier steckt das größte Potenzial, und es macht am meisten Spaß.
+
+Der Grundgedanke: Fällt der Bauhof, ist das ganze Ziel zerstört. Ihr müsst also nicht alles besiegen, ihr braucht nur einen freien Weg dorthin.
+
+Was man über Verteidiger wissen sollte:
+
+- Bewegliche Verteidiger (Infanterie und Fahrzeuge) reagieren auf Einheiten, gegen die sie stark sind, und wechseln dafür die Bahn.
+- Geschütztürme und Mauern bleiben stehen. Die umgeht ihr, oder ihr räumt sie gezielt weg.
+
+So geht ihr vor:
+
+1. Bauhof suchen und die Bahn finden, auf der am wenigsten im Weg steht.
+2. Schauen, welche beweglichen Verteidiger diese Bahn stören.
+3. Eine günstige Einheit als Köder in Welle 1 auf eine andere Bahn stellen, und zwar eine, auf die genau diese Verteidiger anspringen.
+4. Die Hauptmacht in Welle 2 oder 3 durch die frei gewordene Bahn schicken. Jede Welle startet 10 Sekunden später, so bleibt dem Köder Zeit.
+5. Robuste Einheiten nach vorne, die mit viel Schaden dahinter.
+6. Das Passende schicken: Einheiten gegen Infanterie auf Infanterie, Panzerabwehr auf Fahrzeuge, Raketen und Bomber auf Gebäude.
+7. Im Gebäudebereich ist die Munition begrenzt. Jedes Gebäude vor dem Bauhof kostet Schüsse, also möglichst eine Bahn mit wenig davor nehmen.
+
+### 8. Viel simulieren, damit ihr ein Auge dafür bekommt
+
+Simulieren kostet nichts, keine KP und keine Reparaturzeit. Nutzt das aus, auch bei Zielen, die ihr am Ende gar nicht angreift. Am Anfang probiert man viel herum. Nach einer Weile seht ihr schon beim Öffnen, ob ein Ziel schießbar ist, wo der Weg langgeht und welche Verteidiger weg müssen. Dieses Auge kommt nur durchs Üben, und es spart euch später jeden Tag Zeit.
+
+- Die erste Aufstellung ist fast nie die beste. 10 oder 20 Versuche sind völlig normal.
+- Immer nur eine Sache ändern: eine Einheit eine Bahn weiter oder eine Welle später. Dann neu simulieren und vergleichen.
+- Zuerst einen Weg finden, der den Bauhof zerstört. Danach die Reparaturzeit drücken.
+- Einheiten, die nichts beitragen, für diesen Kampf abschalten. Was nicht mitfährt, muss nicht repariert werden.
+- Verluste verteilen: Infanterie, Fahrzeuge und Flieger haben jeweils eine eigene Reparaturzeit, und am Ende bremst euch die längste. TACS zeigt alle drei einzeln an.
+- Vor dem Angriff reparieren. Eine Einheit mit halbem Leben macht auch nur ungefähr halben Schaden.
+- Klappt es auch nach vielen Versuchen nicht mit einem Angriff, nehmt ein anderes Ziel. Zwei Angriffe nur, wenn sich das Ziel wirklich lohnt. Dann im ersten möglichst die Verteidigungseinrichtung zerstören, damit sich die Verteidiger dazwischen schlechter erholen.
+
+### 9. Den Überblick behalten: Ziele speichern und markieren
+
+Wer viel simuliert, verliert schnell den Überblick und schaut sich dieselben Ziele immer wieder an. Dagegen hilft Speichern:
+
+1. Ziel auf der Karte anklicken und auf „Attack!“ gehen. Das öffnet erst einmal nur die Aufstellung, es wird noch nichts angegriffen.
+2. Aufstellen und simulieren, bis es passt.
+3. Links erscheint das kleine Fenster von TACS. Dort auf den Reiter „Layouts“ gehen, einen Namen eintragen und auf „Save“ klicken.
+4. Mit „Load“ holt ihr die Aufstellung später wieder zurück.
+
+Richtig praktisch wird es, wenn gespeicherte Ziele auch auf der Weltkarte markiert sind. Bei mir hat TACS das nicht zuverlässig angezeigt, deshalb gibt es die kleine Erweiterung oben auf dieser Seite. Jedes gespeicherte Ziel wird damit gelb. Alles ohne Farbe ist neu oder noch nicht angeschaut, und ihr seht sofort, wenn etwas Neues auftaucht.
+
+Tipp: Speichert auch Ziele, die ihr nicht schafft, und nennt sie zum Beispiel „zu stark“. Dann sind sie aussortiert und ihr fangt nicht jedes Mal von vorne an.
+
+### 10. Gemeinsam nach vorne: zwei Gruppen, die sich abwechseln
+
+Wir spielen auf einer Malus-Welt. Je weiter ein Ziel über eurem eigenen Angriffslevel liegt, desto schwächer kämpfen eure Einheiten. Einfach immer weiter nach vorne rennen klappt deshalb nicht, man muss zwischendurch wachsen. Allein ist das mühsam, als Allianz geht es richtig gut.
+
+Es gibt nämlich zwei Aufgaben, und beide sind wichtig:
+
+- Vorne Basen schießen: Das bringt uns näher zur Mitte und holt die Points of Interest (POI), von deren Boni alle etwas haben. Für den Einzelnen ist es aber teuer, weil es viel Reparaturzeit frisst und wenig einbringt.
+- Hinten Vorposten schießen: Das bringt richtig viel für Kommandopunkte und Reparaturzeit, wenn man es so macht wie oben beschrieben. Hier wächst eure Armee.
+
+Am besten teilen wir uns dafür in zwei Gruppen auf:
+
+1. Gruppe 1 geht nach vorne, schießt Basen frei und holt POIs.
+2. Gruppe 2 schießt in der Zeit dahinter Vorpostengebiete frei, die vom Level her passen, und farmt sich dort hoch.
+3. Dann wird gewechselt. Wer vorne war, erholt sich als Erstes in den freigeschossenen Vorpostengebieten. Wer sich hochgefarmt hat, geht ausgeruht und stärker nach vorne.
+
+So verteilt sich das teure Schießen auf alle Schultern. Keiner verausgabt sich vorne allein, und jeder kommt einmal in Ruhe zum Wachsen. Wer gerade vorne war, hat etwas für uns alle getan und darf sich danach mit gutem Gewissen die besten Vorposten nehmen.
+
+Damit das klappt, helfen ein paar Absprachen:
+
+- Vorpostengebiete großzügig freischießen, damit mehrere Leute gleichzeitig Platz haben und niemand warten muss.
+- Auf die Höhe achten: Vorposten entstehen rund um die Tunnelausgänge und liegen meist höchstens 2 Level über oder unter dem Tunnel. Damit ein Tunnel welche nachliefert, sollte eure Basis höchstens 6 Felder entfernt sein und euer Angriffslevel höchstens 6 unter dem Tunnel liegen.
+- Das nächste Vorpostengebiet schon vorbereiten, bevor die vordere Gruppe zurückkommt. Dann geht keine Zeit verloren.
+- Kurz in den Chat schreiben, wer gerade vorne ist, wer hinten farmt und wann gewechselt wird. Guter Zeitpunkt: wenn bei den Leuten vorne die Reparaturzeit knapp wird.
+
+Wer neu ist oder noch eine kleinere Armee hat, fängt am besten hinten an und hilft beim Freischießen. Auch das bringt uns alle voran.
+
+### 11. Armee ausbauen
+
+- Die Kommandozentrale bestimmt, wie hoch eure Einheiten werden dürfen und wie viele Armeepunkte ihr habt. Sie darf ruhig vorauslaufen.
+- Lieber wenige Einheitentypen, die ihr ständig benutzt, richtig hochziehen als alles ein bisschen.
+- Köder dürfen niedrig bleiben, die sind schnell repariert.
+- Kaserne, Fabrik und Flugfeld mit hochziehen, denn jedes Level verkürzt die Reparaturzeit. Zuerst das Gebäude, dessen Einheiten am längsten brauchen.
+
+### 12. Kleine Checkliste für heute
+
+- Hat jeder Akku in der Hauptbasis 8 Kraftwerke, in den Cash-Basen mindestens 7?
+- Berührt mein bestes Silo 4 oder 5 Sammler?
+- Stehen irgendwo Silos mit nur 2 oder 3 Sammlern, aus denen eine Raffinerie werden könnte?
+- Brauche ich meine Verteidigungsgebäude gerade wirklich?
+- Habe ich vor dem letzten Angriff mehrere Aufstellungen simuliert?
+- Sind die Ziele, die ich schon kenne, gespeichert und markiert?
+
+Wenn ihr unsicher seid, schreibt mich gern an. Wir schauen uns eure Basis dann zusammen an, zu zweit sieht man oft mehr. Viel Spaß beim Tüfteln!
+
+<a name="fr"></a>
+
+# Français
+
+- [L'extension](#fr-ext)
+- [Les scripts](#fr-scripts)
+- [Le guide](#fr-guide)
+
+<a name="fr-ext"></a>
+
+## L'extension : mémoire des layouts
+
+Une petite extension Chrome qui complète le SoO Script Pack.
+
+- **Voir les cibles enregistrées :** les camps, avant-postes et bases pour lesquels vous avez enregistré une formation dans TACS deviennent jaunes sur la carte du monde. Tout ce qui n'a pas de couleur est nouveau ou n'a pas encore été regardé.
+- **Mémoriser les layouts :** le scanner de bases reçoit un bouton « Layout-Gedächtnis » (mémoire des layouts). Il affiche tous les layouts que votre jeu a déjà chargés, même s'il n'y a plus rien à cet endroit. Tout est conservé après un redémarrage.
+
+Les boutons de l'extension sont en allemand.
+
+**Installation**
+
+1. Téléchargez le [ZIP](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) et décompressez-le.
+2. Ouvrez `chrome://extensions` dans Chrome et activez le mode développeur en haut à droite.
+3. Cliquez sur « Charger l'extension non empaquetée » et choisissez le dossier `Layout-Gedaechtnis`.
+4. Rechargez le jeu.
+
+Ensuite, ne supprimez pas et ne déplacez pas ce dossier : Chrome charge l'extension à partir de là. Le marquage jaune a besoin de TACS, la liste des layouts a besoin du scanner de bases. Les deux se trouvent dans le pack de scripts ci-dessous.
+
+**Ce qu'elle fait et ne fait pas :** elle lit seulement ce que le jeu a déjà chargé. Elle ne lance aucune attaque et ne construit rien. Lors d'un scan sur une très grande zone, elle déplace la carte pour que le jeu charge les parties manquantes. Vos données restent sur votre ordinateur. Si vous retirez l'extension de Chrome, les layouts mémorisés sont perdus : utilisez d'abord « Sichern » (sauvegarder). Utilisation à vos propres risques. C'est un projet de fan, sans aucun lien avec EA.
+
+<a name="fr-scripts"></a>
+
+## Les scripts
+
+Le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) est une extension prête à l'emploi qui contient la plupart des scripts connus. Après l'installation, vous pouvez les cocher un par un. Voici ceux que j'utilise :
+
+| Script | À quoi il sert |
+|---|---|
+| TACS | Le simulateur. Affiche le résultat, le butin et le temps de réparation avant l'attaque. |
+| Basescanner AIO | Liste les cibles et les layouts des environs. Aide aussi à trouver un bon emplacement pour la prochaine base. |
+| MaelstromTools | Indique entre autres le temps restant jusqu'au prochain MCV. |
+| Available Loot Summary | Affiche le butin d'une cible quand on clique dessus, aussi par point de commandement. |
+| Bouton CnCTAOpt | Ouvre une base directement dans le planificateur. |
+| Bouton de coordonnées | Insère les coordonnées d'une cible dans le chat. |
+
+Laissez désactivé tout ce qui agit tout seul, par exemple la réparation ou la collecte automatique. Cela peut enfreindre les règles d'EA. « Base Share » envoie des données sur vous à un autre site, je le laisserais désactivé aussi.
+
+<a name="fr-guide"></a>
+
+## Le guide : des bases solides et des combats propres
+
+Bonjour à tous,
+
+j'ai noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque rien de tout cela, il faut d'abord le découvrir. Prenez ce qui vous convient et commencez tranquillement par une seule chose. Même de petits changements se remarquent vite.
+
+### L'essentiel en bref
+
+- Base principale : énergie et attaque. Des accumulateurs entourés de 8 centrales.
+- Bases cash : tibérium et crédits. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
+- N'attaquez pas simplement tout ce qui est à portée. Regardez d'abord ce que cela rapporte et ce que cela coûte.
+- Simulez beaucoup. C'est ainsi que l'on apprend à voir ce qui vaut la peine.
+- Attirez les défenseurs ailleurs au lieu de passer en force.
+- Attaquez près de chez vous et, si possible, terminez la cible en une seule attaque (one-hit).
+- Le prochain MCV (la prochaine base) passe presque toujours en premier dans la recherche.
+
+### 1. Comment les bâtiments s'entraident
+
+Les 8 cases autour comptent toujours, y compris en diagonale.
+
+- Accumulateur : reçoit un bonus pour chaque centrale qui le touche.
+- Centrale : reçoit un bonus pour chaque champ de cristal voisin, et un autre dès qu'elle touche un accumulateur.
+- Silo : reçoit un bonus pour chaque collecteur qui le touche.
+- Collecteur : doit toucher au moins un silo.
+- Raffinerie : reçoit un bonus pour chaque champ de tibérium voisin, et un autre dès qu'elle touche une centrale.
+
+Un « silo de 5 » est donc un silo qui touche 5 collecteurs. Un « accumulateur de 8 » est entouré de 8 centrales.
+
+### 2. La base principale
+
+C'est d'ici que vous attaquez. Améliorer les unités coûte beaucoup d'énergie en plus du cristal, donc tout tourne ici autour de l'énergie.
+
+Ce qu'il faut y mettre :
+
+- 2 à 3 accumulateurs, de préférence avec 8 centrales chacun
+- le chantier de construction et le centre de commandement
+- la caserne (Nod : Main de Nod), l'usine d'armement et l'aérodrome, car ils réparent votre armée
+- sur les places restantes, d'autres centrales ou quelques raffineries bien placées
+
+Une astuce pour économiser des emplacements : deux accumulateurs peuvent partager des centrales. Vous obtenez ainsi deux accumulateurs de 8 complets avec 13 centrales au lieu de 16 (C = centrale, A = accumulateur) :
+
+```
+C C C C C
+C A C A C
+C C C C C
+```
+
+Améliorez d'abord les accumulateurs, les centrales peuvent rester nettement plus bas. Chez moi, les deux accumulateurs de 8 sont actuellement au niveau 21 et les centrales aux niveaux 9 à 10.
+
+Vous pouvez vous passer de bâtiments de défense ici tant que personne ne vous attaque. Sur notre monde, les Oubliés n'attaquent pas les bases des joueurs. Le QG de défense et l'installation de défense occupent deux places qui pourraient accueillir des centrales. Si une guerre menace ou si des joueurs ennemis sont proches, il faut bien sûr remettre la défense.
+
+### 3. Les bases cash
+
+Ces bases gagnent les crédits et le tibérium pour tout le reste.
+
+- Silos : mieux vaut quelques très bons silos que beaucoup de moyens. Un silo de 5 suffit souvent, éventuellement avec un silo de 4. Si les champs le permettent, un de 5 et deux de 4 vont aussi.
+- Pourquoi : à coût égal, un silo de 5 rapporte deux fois et demie plus qu'un silo de 2. Un silo avec seulement 2 ou 3 collecteurs prend le plus souvent la place d'une raffinerie.
+- Collecteurs : d'abord sur les champs de tibérium à côté du silo. Une grande partie du cristal vient des attaques.
+- Raffineries : sur les places libres avec le plus de champs de tibérium autour et une centrale comme voisine. Les crédits freinent souvent la prochaine base, alors construisez-en beaucoup.
+- Énergie : un accumulateur suffit, et 7 centrales suffisent ici.
+- Gardez le centre de commandement à un niveau bas et laissez de côté la caserne, l'usine et l'aérodrome. On attaque de toute façon depuis la base principale.
+
+En exemple, ma propre base cash avec 32 emplacements : un silo de 5, 6 collecteurs, un accumulateur avec 7 centrales, 2 autres centrales entre les raffineries et 14 raffineries.
+
+### 4. Réorganiser sa base sans stress
+
+1. Décidez ce que doit être la base : base principale ou base cash.
+2. Regardez les champs. Où une place libre touche-t-elle le plus de champs de tibérium ? C'est là que va le silo. Où y a-t-il de la place pour un anneau complet de 8 centrales ? C'est là que va l'accumulateur.
+3. Déplacez d'abord, démolissez ensuite. La démolition rend environ 90 % du coût.
+4. Dépensez vos réserves avant de démolir des silos ou des accumulateurs, car des ressources peuvent être perdues avec le stockage.
+5. Placez le chantier de construction, le centre de commandement et les bâtiments militaires au bord. Ils n'ont pas besoin de voisins et ne peuvent de toute façon pas se toucher.
+6. Ensuite, récupérez régulièrement vos paquets et ne laissez rien dans un stockage plein.
+
+Avec CnCTAOpt, vous pouvez planifier une base à l'avance sans rien casser.
+
+### 5. Ordre de recherche
+
+GDI :
+
+1. Pitbull et escouade de missiles
+2. Predator
+3. Firehawk, le plus tôt possible
+4. MCV pour la 2e base
+5. Zone Trooper
+6. MCV pour la 3e base
+7. Orca
+8. puis Juggernaut, Mammouth et Kodiak
+
+Nod :
+
+1. Militants lance-roquettes
+2. Black Hand
+3. Vertigo, le plus tôt possible
+4. MCV pour la 2e base
+5. Scorpion
+6. MCV pour la 3e base
+7. Cobra
+8. puis Specter, Avatar et Salamander
+
+Quelques remarques :
+
+- Firehawk et Vertigo sont si précieux au début parce qu'ils détruisent les bâtiments depuis les airs.
+- Dès que le prochain MCV est à portée, économisez pour lui. La 3e base coûte par exemple 12 millions de crédits et 9,5 millions de points de recherche. Une base de plus rapporte chaque jour, une unité de plus non.
+- Ne recherchez la défense et les armes de soutien que si vous en avez vraiment besoin.
+- Parmi les améliorations tardives, la nanotechnologie pour Firehawk et Vertigo vaut la peine assez tôt : 25 % de temps de réparation en moins.
+
+### 6. Choisir ses cibles au lieu de tirer sur tout
+
+On voit un camp à portée et on clique, cela nous est arrivé à tous. Mais ensuite les points de commandement (PC) et le temps de réparation sont partis, et la meilleure cible d'à côté n'est plus possible. On ne reçoit qu'environ 10 PC par heure. Posez-vous donc quatre petites questions avant chaque attaque :
+
+- De quoi ai-je besoin maintenant : cristal, crédits, tibérium ou points de recherche ?
+- Cette cible en rapporte-t-elle assez pour les PC qu'elle coûte ?
+- Est-ce que j'y arrive en une seule attaque ?
+- Combien de temps de réparation cela me coûte-t-il ?
+
+Quelques chiffres :
+
+- Une attaque coûte 10 PC plus 1 PC par case sur votre propre territoire. En territoire étranger, c'est 3 PC par case.
+- Bonne règle : pas plus de 16 PC environ par attaque. Cela fait 6 cases sur votre territoire ou 2 cases en territoire étranger.
+- Deux attaques sur la même cible divisent le gain par PC par deux, trois attaques par trois. Un exemple de ma carte : un avant-poste de niveau 19 rapporte environ 31 500 cristaux par PC en une attaque, mais seulement environ 15 800 en deux attaques.
+- Les avant-postes sont mieux défendus que les camps, mais ils rapportent aussi plus.
+- Si rien ne convient, déplacez votre base ou attendez un peu. Une mauvaise cible coûte plus cher au final.
+
+### 7. Combattre : attirer au lieu de forcer
+
+C'est ici qu'il y a le plus à gagner, et c'est aussi le plus amusant.
+
+L'idée de base : quand le chantier de construction tombe, toute la cible est détruite. Vous n'avez donc pas besoin de tout battre, il vous faut seulement un chemin libre jusqu'à lui.
+
+Ce qu'il faut savoir sur les défenseurs :
+
+- Les défenseurs mobiles (infanterie et véhicules) réagissent aux unités contre lesquelles ils sont forts et changent de couloir pour elles.
+- Les tourelles et les murs ne bougent pas. Contournez-les ou détruisez-les de façon ciblée.
+
+Comment procéder :
+
+1. Cherchez le chantier de construction et le couloir avec le moins d'obstacles.
+2. Regardez quels défenseurs mobiles gênent ce couloir.
+3. Placez une unité bon marché comme appât en vague 1 dans un autre couloir, une unité qui attire justement ces défenseurs.
+4. Envoyez le gros des forces par le couloir libéré en vague 2 ou 3. Chaque vague part 10 secondes plus tard, ce qui laisse du temps à l'appât.
+5. Les unités solides devant, celles qui font beaucoup de dégâts derrière.
+6. Envoyez ce qui convient : anti-infanterie contre l'infanterie, antichar contre les véhicules, roquettes et bombardiers contre les bâtiments.
+7. Les munitions sont limitées dans la zone des bâtiments. Chaque bâtiment devant le chantier de construction coûte des tirs, choisissez donc un couloir peu encombré.
+
+### 8. Beaucoup simuler pour se faire l'œil
+
+Simuler ne coûte rien, ni PC ni temps de réparation. Profitez-en, même sur des cibles que vous n'attaquerez pas. Au début, on essaie beaucoup de choses. Après un certain temps, vous voyez dès l'ouverture si une cible est faisable, par où passer et quels défenseurs doivent partir. Ce coup d'œil ne vient qu'avec la pratique, et il vous fera ensuite gagner du temps chaque jour.
+
+- La première formation n'est presque jamais la meilleure. 10 ou 20 essais sont tout à fait normaux.
+- Ne changez qu'une chose à la fois : une unité un couloir plus loin ou une vague plus tard. Puis simulez à nouveau et comparez.
+- Trouvez d'abord un moyen de détruire le chantier de construction. Réduisez ensuite le temps de réparation.
+- Désactivez pour ce combat les unités qui n'apportent rien. Ce qui ne participe pas n'a pas besoin de réparation.
+- Répartissez les pertes : l'infanterie, les véhicules et l'aviation ont chacun leur propre temps de réparation, et c'est le plus long qui vous freine. TACS affiche les trois.
+- Réparez avant d'attaquer. Une unité à moitié de sa vie ne fait qu'environ la moitié des dégâts.
+- Si cela ne marche toujours pas en une attaque après beaucoup d'essais, prenez une autre cible. Deux attaques seulement si la cible en vaut vraiment la peine. Essayez alors de détruire l'installation de défense dès la première, pour que les défenseurs récupèrent moins entre les deux.
+
+### 9. Garder la vue d'ensemble : enregistrer et marquer les cibles
+
+Quand on simule beaucoup, on s'y perd vite et on regarde toujours les mêmes cibles. Enregistrer aide :
+
+1. Cliquez sur une cible sur la carte, puis sur « Attack! ». Cela ouvre seulement la formation, rien n'est encore attaqué.
+2. Placez vos unités et simulez jusqu'à ce que cela convienne.
+3. La petite fenêtre de TACS apparaît à gauche. Ouvrez l'onglet « Layouts », entrez un nom et cliquez sur « Save ».
+4. « Load » permet de retrouver la formation plus tard.
+
+Cela devient vraiment pratique quand les cibles enregistrées sont aussi marquées sur la carte du monde. Chez moi, TACS ne l'affichait pas de façon fiable, c'est pourquoi il y a la petite extension en haut de cette page. Chaque cible enregistrée devient jaune. Tout ce qui n'a pas de couleur est nouveau ou pas encore regardé, et vous voyez tout de suite quand quelque chose de nouveau apparaît.
+
+Conseil : enregistrez aussi les cibles que vous n'arrivez pas à battre et appelez-les par exemple « trop fort ». Elles sont alors triées et vous ne recommencez pas à zéro à chaque fois.
+
+### 10. Avancer ensemble : deux groupes qui se relaient
+
+Nous jouons sur un monde avec moral. Plus une cible dépasse votre propre niveau d'attaque, plus vos unités combattent faiblement. Foncer toujours plus loin ne marche donc pas, il faut grandir entre-temps. Seul, c'est pénible ; en alliance, cela marche très bien.
+
+Il y a deux tâches, et les deux sont importantes :
+
+- Attaquer des bases à l'avant : cela nous rapproche du centre et nous donne les points d'intérêt (POI), dont les bonus profitent à tous. Pour chacun, c'est toutefois cher, car cela coûte beaucoup de temps de réparation et rapporte peu.
+- Attaquer des avant-postes à l'arrière : cela rapporte beaucoup pour vos points de commandement et votre temps de réparation si vous procédez comme décrit plus haut. C'est ici que votre armée grandit.
+
+Le mieux est de nous répartir en deux groupes :
+
+1. Le groupe 1 va à l'avant, dégage des bases et prend des POI.
+2. Pendant ce temps, le groupe 2 dégage derrière lui des zones d'avant-postes du bon niveau et y progresse.
+3. Puis on échange. Ceux qui étaient à l'avant récupèrent d'abord dans les zones d'avant-postes dégagées. Ceux qui ont progressé partent à l'avant, reposés et plus forts.
+
+Ainsi, les attaques coûteuses sont réparties entre tous. Personne ne s'épuise seul à l'avant, et chacun a une phase calme pour grandir. Si vous revenez de l'avant, vous avez fait quelque chose pour nous tous et vous pouvez prendre les meilleurs avant-postes la conscience tranquille.
+
+Quelques accords aident :
+
+- Dégagez largement les zones d'avant-postes, pour que plusieurs joueurs aient de la place en même temps et que personne n'attende.
+- Faites attention au niveau : les avant-postes apparaissent autour des sorties de tunnel et ont le plus souvent au maximum 2 niveaux de plus ou de moins que le tunnel. Pour qu'un tunnel en fournisse de nouveaux, votre base devrait être à 6 cases au maximum et votre niveau d'attaque au maximum 6 niveaux sous celui du tunnel.
+- Préparez la prochaine zone d'avant-postes avant le retour du groupe de l'avant, pour ne pas perdre de temps.
+- Écrivez brièvement dans le chat qui est à l'avant, qui progresse à l'arrière et quand on échange. Bon moment : quand le temps de réparation devient court à l'avant.
+
+Si vous êtes nouveau ou si votre armée est encore petite, commencez de préférence à l'arrière et aidez à dégager. Cela aussi nous fait tous avancer.
+
+### 11. Développer son armée
+
+- Le centre de commandement détermine le niveau maximal de vos unités et le nombre de vos points d'armée. Il peut sans problème avoir de l'avance.
+- Mieux vaut bien monter quelques types d'unités que vous utilisez tout le temps que tout monter un peu.
+- Les appâts peuvent rester à un niveau bas, ils sont vite réparés.
+- Montez aussi la caserne, l'usine et l'aérodrome, car chaque niveau réduit le temps de réparation. Commencez par le bâtiment dont les unités mettent le plus de temps.
+
+### 12. Petite liste pour aujourd'hui
+
+- Chaque accumulateur de ma base principale a-t-il 8 centrales, et au moins 7 dans les bases cash ?
+- Mon meilleur silo touche-t-il 4 ou 5 collecteurs ?
+- Ai-je des silos avec seulement 2 ou 3 collecteurs qui pourraient devenir une raffinerie ?
+- Ai-je vraiment besoin de mes bâtiments de défense en ce moment ?
+- Ai-je simulé plusieurs formations avant ma dernière attaque ?
+- Les cibles que je connais déjà sont-elles enregistrées et marquées ?
+
+Si vous n'êtes pas sûr, écrivez-moi. Nous regarderons votre base ensemble, à deux on voit souvent plus de choses. Amusez-vous bien à expérimenter !
