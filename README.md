@@ -72,7 +72,7 @@ After ticking the scripts, scroll down in the settings of the pack, click the sa
 
 Hello everyone,
 
-a few words about me first: I have played on around 100 servers, back then always in the top alliances. After a break of a few years I am back now. I noticed a few things in our bases and fights that can bring a lot with little effort, and I would like to help you with them. If you have a question or are stuck somewhere, feel free to talk to me any time.
+a few words about me first: I have played on around 100 servers, back then always in the top alliances. After a break of a few years I am back now. I only started on this server on 23 December 2026, so do not be surprised that I am still further down in our alliance. I noticed a few things in our bases and fights that can bring a lot with little effort, and I would like to help you with them. If you have a question or are stuck somewhere, feel free to talk to me any time.
 
 So I wrote down what helped me most in this game. The game itself never tells you much of this, you have to find it out first. Pick what suits you and feel free to start with just one thing. Even small changes make a difference quickly.
 
@@ -361,7 +361,7 @@ Nach dem Anhaken in den Einstellungen des Packs nach unten scrollen, auf den Spe
 
 Hallo zusammen,
 
-kurz zu mir: Ich habe an die 100 Server gespielt, früher immer in den Top-Allianzen. Nach ein paar Jahren Pause bin ich jetzt wieder zurück. Mir sind bei unseren Basen und Kämpfen ein paar Dinge aufgefallen, die mit wenig Aufwand viel bringen, und dabei möchte ich euch gern helfen. Wenn ihr Fragen habt oder irgendwo festhängt, kommt jederzeit gern auf mich zu und sprecht mich an.
+kurz zu mir: Ich habe an die 100 Server gespielt, früher immer in den Top-Allianzen. Nach ein paar Jahren Pause bin ich jetzt wieder zurück. Auf diesem Server habe ich erst am 23. Dezember 2026 angefangen, also wundert euch nicht, dass ich in unserer Allianz noch weiter hinten stehe. Mir sind bei unseren Basen und Kämpfen ein paar Dinge aufgefallen, die mit wenig Aufwand viel bringen, und dabei möchte ich euch gern helfen. Wenn ihr Fragen habt oder irgendwo festhängt, kommt jederzeit gern auf mich zu und sprecht mich an.
 
 Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. Vieles davon sagt einem das Spiel nirgends, das muss man erst einmal herausfinden. Pickt euch raus, was zu euch passt, und fangt ruhig mit einer einzigen Sache an. Schon kleine Umbauten merkt man schnell.
 
@@ -652,7 +652,7 @@ Après avoir coché les scripts, descendez dans les réglages du pack, cliquez s
 
 Bonjour à tous,
 
-quelques mots sur moi d'abord : j'ai joué sur une centaine de serveurs, à l'époque toujours dans les meilleures alliances. Après quelques années de pause, me voilà de retour. J'ai remarqué dans nos bases et nos combats quelques points qui peuvent rapporter beaucoup avec peu d'efforts, et j'aimerais vous aider. Si vous avez des questions ou si vous êtes bloqués quelque part, n'hésitez pas à venir me parler à tout moment.
+quelques mots sur moi d'abord : j'ai joué sur une centaine de serveurs, à l'époque toujours dans les meilleures alliances. Après quelques années de pause, me voilà de retour. Je n'ai commencé sur ce serveur que le 23 décembre 2026, ne soyez donc pas surpris de me voir encore assez bas dans notre alliance. J'ai remarqué dans nos bases et nos combats quelques points qui peuvent rapporter beaucoup avec peu d'efforts, et j'aimerais vous aider. Si vous avez des questions ou si vous êtes bloqués quelque part, n'hésitez pas à venir me parler à tout moment.
 
 J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque rien de tout cela, il faut d'abord le découvrir. Prenez ce qui vous convient et commencez tranquillement par une seule chose. Même de petits changements se remarquent vite.
 
