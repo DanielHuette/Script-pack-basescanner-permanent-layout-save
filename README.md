@@ -120,7 +120,11 @@ These bases earn the credits and tiberium for everything else.
 - Power: one accumulator is enough, and 7 power plants will do here.
 - Keep the Command Center low and leave out Barracks, War Factory and Airfield. You attack from the main base anyway.
 
-My own cash base with 32 building slots as an example: one 5 silo, 6 harvesters, one accumulator with 7 power plants, 2 more power plants between the refineries, and 14 refineries.
+This is the plan for my own cash base with 32 building slots as an example: one 5 silo with 5 harvesters, one accumulator with 7 power plants, 2 more power plants between the refineries, 15 refineries and the Command Center.
+
+![Plan of a cash base with one 5 silo, one accumulator and 15 refineries](cash-base-en.png)
+
+Two details are worth a look: a single tiberium field without a silo next to it gets no harvester, it is better to build a refinery instead. And the refinery on the far right next to the power ring touches 3 power plants without taking a slot at the accumulator.
 
 ### 4. Rebuilding without stress
 
@@ -479,7 +483,11 @@ Diese Basen verdienen das Geld und das Tiberium für alles andere.
 - Strom: Ein Akku reicht, hier genügen auch 7 Kraftwerke.
 - Kommandozentrale niedrig lassen, Kaserne, Fabrik und Flugfeld weglassen. Angegriffen wird ja aus der Hauptbasis.
 
-Als Beispiel meine eigene Cash-Basis mit 32 Bauplätzen: ein 5er-Silo, 6 Sammler, ein Akku mit 7 Kraftwerken, 2 weitere Kraftwerke zwischen den Raffinerien und 14 Raffinerien.
+Als Beispiel der Plan für meine eigene Cash-Basis mit 32 Bauplätzen: ein 5er-Silo mit 5 Sammlern, ein Akku mit 7 Kraftwerken, 2 weitere Kraftwerke zwischen den Raffinerien, 15 Raffinerien und die Kommandozentrale.
+
+![Plan einer Cash-Basis mit einem 5er-Silo, einem Akku und 15 Raffinerien](cash-base-de.png)
+
+Zwei Kleinigkeiten lohnen einen Blick: Ein einzelnes Tiberiumfeld ohne Silo daneben bekommt keinen Sammler, dafür baut ihr besser eine Raffinerie. Und die Raffinerie ganz rechts neben dem Kraftwerksring berührt 3 Kraftwerke, ohne einen Platz am Akku zu belegen.
 
 ### 4. So baut ihr ohne Stress um
 
@@ -836,7 +844,11 @@ Ces bases gagnent les crédits et le tibérium pour tout le reste.
 - Énergie : un accumulateur suffit, et 7 centrales suffisent ici.
 - Gardez le centre de commandement à un niveau bas et laissez de côté la caserne, l'usine et l'aérodrome. On attaque de toute façon depuis la base principale.
 
-En exemple, ma propre base cash avec 32 emplacements : un silo de 5, 6 collecteurs, un accumulateur avec 7 centrales, 2 autres centrales entre les raffineries et 14 raffineries.
+En exemple, le plan de ma propre base cash avec 32 emplacements : un silo de 5 avec 5 collecteurs, un accumulateur avec 7 centrales, 2 autres centrales entre les raffineries, 15 raffineries et le centre de commandement.
+
+![Plan d'une base cash avec un silo de 5, un accumulateur et 15 raffineries](cash-base-fr.png)
+
+Deux détails méritent un coup d'œil : un champ de tibérium isolé, sans silo à côté, ne reçoit pas de collecteur, mieux vaut construire une raffinerie à la place. Et la raffinerie tout à droite, à côté de l'anneau de centrales, touche 3 centrales sans prendre de place autour de l'accumulateur.
 
 ### 4. Réorganiser sa base sans stress
 
