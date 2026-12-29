@@ -68,7 +68,9 @@ After ticking the scripts, scroll down in the settings of the pack, click the sa
 
 Hello everyone,
 
-I wrote down what helped me most in this game. The game itself never tells you much of this, you have to find it out first. Pick what suits you and feel free to start with just one thing. Even small changes make a difference quickly.
+a few words about me first: I have played on around 100 servers, back then always in the top alliances. After a break of a few years I am back now. I noticed a few things in our bases and fights that can bring a lot with little effort, and I would like to help you with them.
+
+So I wrote down what helped me most in this game. The game itself never tells you much of this, you have to find it out first. Pick what suits you and feel free to start with just one thing. Even small changes make a difference quickly.
 
 ### The most important points
 
@@ -351,7 +353,9 @@ Nach dem Anhaken in den Einstellungen des Packs nach unten scrollen, auf den Spe
 
 Hallo zusammen,
 
-ich habe euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. Vieles davon sagt einem das Spiel nirgends, das muss man erst einmal herausfinden. Pickt euch raus, was zu euch passt, und fangt ruhig mit einer einzigen Sache an. Schon kleine Umbauten merkt man schnell.
+kurz zu mir: Ich habe an die 100 Server gespielt, früher immer in den Top-Allianzen. Nach ein paar Jahren Pause bin ich jetzt wieder zurück. Mir sind bei unseren Basen und Kämpfen ein paar Dinge aufgefallen, die mit wenig Aufwand viel bringen, und dabei möchte ich euch gern helfen.
+
+Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. Vieles davon sagt einem das Spiel nirgends, das muss man erst einmal herausfinden. Pickt euch raus, was zu euch passt, und fangt ruhig mit einer einzigen Sache an. Schon kleine Umbauten merkt man schnell.
 
 ### Das Wichtigste in Kürze
 
@@ -636,7 +640,9 @@ Après avoir coché les scripts, descendez dans les réglages du pack, cliquez s
 
 Bonjour à tous,
 
-j'ai noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque rien de tout cela, il faut d'abord le découvrir. Prenez ce qui vous convient et commencez tranquillement par une seule chose. Même de petits changements se remarquent vite.
+quelques mots sur moi d'abord : j'ai joué sur une centaine de serveurs, à l'époque toujours dans les meilleures alliances. Après quelques années de pause, me voilà de retour. J'ai remarqué dans nos bases et nos combats quelques points qui peuvent rapporter beaucoup avec peu d'efforts, et j'aimerais vous aider.
+
+J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque rien de tout cela, il faut d'abord le découvrir. Prenez ce qui vous convient et commencez tranquillement par une seule chose. Même de petits changements se remarquent vite.
 
 ### L'essentiel en bref
 
