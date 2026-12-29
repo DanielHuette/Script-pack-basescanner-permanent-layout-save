@@ -54,6 +54,7 @@ So I wrote down what helped me most in this game. The game itself never tells yo
 
 - **Shooting well is the most important thing of all.** Good attacks bring you crystal, credits and research points, and that is what makes you grow. Everything else in this guide supports it.
 - **Main base: almost only accumulators with power plants.** The goal is 4 accumulators, ideally each with 8 power plants, plus the buildings for attacking and repairing.
+- **Keep your repair buildings high:** Barracks (Nod: Hand of Nod), War Factory and Airfield, ideally always a touch higher than the Command Center. On a world with morale this is one of the most important things, because it lets you keep shooting.
 - **Cash bases: go for tiberium, the green stuff**, and for credits. Do not invest much in crystal production, your crystal comes from attacks. One good 5-harvester silo, maybe one with 4, plus many refineries.
 - Do not simply shoot everything in range. First look at what it brings and what it costs.
 - Simulate a lot. That is how you develop an eye for what is worth it.
@@ -81,7 +82,7 @@ What belongs in it:
 
 - **4 accumulators, ideally each with 8 power plants.** That is the goal. As long as you do not have enough building slots, 2 or 3 are a normal step on the way
 - Construction Yard and Command Center
-- Barracks (Nod: Hand of Nod), War Factory and Airfield, because they repair your army
+- Barracks (Nod: Hand of Nod), War Factory and Airfield, because they repair your army. Ideally always a touch higher than the Command Center
 - more power plants or a few well-placed refineries on the remaining slots
 
 A trick that saves building slots: accumulators can share power plants. If the terrain allows it, 4 full 8 accumulators fit into 5 by 5 fields and need only 21 instead of 32 power plants (P = power plant, A = accumulator). This is the goal:
@@ -266,15 +267,18 @@ If you are new or still have a smaller army, start at the back and help with cle
 
 ### 11. Building up your army
 
-- The Command Center decides how high your units can go and how many army points you have. It may well run ahead.
+- The Command Center decides how high your units can go and how many army points you have.
 - Better to raise a few unit types you use all the time than everything a little.
 - Bait units can stay low, they are repaired quickly.
-- Upgrade Barracks, War Factory and Airfield as well, because every level shortens the repair time. Start with the building whose units take longest.
+- **Upgrade the repair buildings first, then the Command Center.** Barracks, War Factory and Airfield should ideally always be a touch higher than the Command Center. Every level shortens the repair time, and higher units take longer to repair. If the repair buildings fall behind, your army stands still instead of shooting.
+- This matters most on a world with morale like ours, because fights at the front cost a lot of repair time.
+- Start with the building whose units take longest.
 
 ### 12. A small checklist for today
 
 - Am I on the way to 4 accumulators in my main base?
 - Does every accumulator in my main base have 8 power plants, and at least 7 in the cash bases?
+- Are Barracks, War Factory and Airfield a touch higher than my Command Center?
 - Does my best silo touch 4 or 5 harvesters?
 - Are there silos with only 2 or 3 harvesters that could become a refinery?
 - Do I really need my defense buildings right now?
@@ -387,6 +391,7 @@ Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. 
 
 - **Gut schießen ist das Allerwichtigste.** Gute Angriffe bringen euch Kristall, Credits und Forschungspunkte, und davon wachst ihr. Alles andere in diesem Guide hilft euch dabei.
 - **Hauptbasis: fast nur Akkus mit Kraftwerken.** Das Ziel sind 4 Akkus, am besten jeder mit 8 Kraftwerken, dazu die Gebäude zum Angreifen und Reparieren.
+- **Reparaturgebäude hoch halten:** Kaserne (Nod: Hand von Nod), Kriegsfabrik und Flugfeld, am besten immer einen Tick höher als die Kommandozentrale. Auf einer Malus-Welt ist das mit das Wichtigste, weil ihr nur so ständig schießen könnt.
 - **Cash-Basen: auf Tiberium setzen, also das Grüne**, und auf Credits. In Kristallproduktion nicht groß investieren, den Kristall holt ihr euch mit Angriffen. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
 - Nicht einfach alles schießen, was in Reichweite ist. Erst schauen, was es bringt und was es kostet.
 - Viel simulieren. Damit bekommt ihr ein Auge dafür, was sich lohnt.
@@ -414,7 +419,7 @@ Das gehört hinein:
 
 - **4 Akkus, am besten jeder mit 8 Kraftwerken.** Das ist das Ziel. Solange euch noch Bauplätze fehlen, sind 2 oder 3 ein ganz normaler Zwischenschritt
 - Bauhof und Kommandozentrale
-- Kaserne (Nod: Hand von Nod), Kriegsfabrik und Flugfeld, denn die reparieren eure Armee
+- Kaserne (Nod: Hand von Nod), Kriegsfabrik und Flugfeld, denn die reparieren eure Armee. Am besten immer einen Tick höher als die Kommandozentrale
 - auf den übrigen Plätzen weitere Kraftwerke oder ein paar gut liegende Raffinerien
 
 Ein Trick, der Bauplätze spart: Akkus können sich Kraftwerke teilen. Wenn das Gelände es zulässt, passen 4 volle 8er-Akkus in 5 mal 5 Felder und brauchen nur 21 statt 32 Kraftwerke (K = Kraftwerk, A = Akku). Das ist das Ziel:
@@ -599,15 +604,18 @@ Wer neu ist oder noch eine kleinere Armee hat, fängt am besten hinten an und hi
 
 ### 11. Armee ausbauen
 
-- Die Kommandozentrale bestimmt, wie hoch eure Einheiten werden dürfen und wie viele Armeepunkte ihr habt. Sie darf ruhig vorauslaufen.
+- Die Kommandozentrale bestimmt, wie hoch eure Einheiten werden dürfen und wie viele Armeepunkte ihr habt.
 - Lieber wenige Einheitentypen, die ihr ständig benutzt, richtig hochziehen als alles ein bisschen.
 - Köder dürfen niedrig bleiben, die sind schnell repariert.
-- Kaserne, Fabrik und Flugfeld mit hochziehen, denn jedes Level verkürzt die Reparaturzeit. Zuerst das Gebäude, dessen Einheiten am längsten brauchen.
+- **Erst die Reparaturgebäude hochziehen, dann die Kommandozentrale.** Kaserne, Kriegsfabrik und Flugfeld sollten am besten immer einen Tick höher sein als die Kommandozentrale. Jedes Level verkürzt die Reparaturzeit, und höhere Einheiten brauchen länger. Hinken die Reparaturgebäude hinterher, steht eure Armee still, statt zu schießen.
+- Gerade auf einer Malus-Welt wie unserer ist das mit das Wichtigste, weil die Kämpfe vorne viel Reparaturzeit kosten.
+- Fangt mit dem Gebäude an, dessen Einheiten am längsten brauchen.
 
 ### 12. Kleine Checkliste für heute
 
 - Bin ich in der Hauptbasis auf dem Weg zu 4 Akkus?
 - Hat jeder Akku in der Hauptbasis 8 Kraftwerke, in den Cash-Basen mindestens 7?
+- Sind Kaserne, Kriegsfabrik und Flugfeld einen Tick höher als meine Kommandozentrale?
 - Berührt mein bestes Silo 4 oder 5 Sammler?
 - Stehen irgendwo Silos mit nur 2 oder 3 Sammlern, aus denen eine Raffinerie werden könnte?
 - Brauche ich meine Verteidigungsgebäude gerade wirklich?
@@ -718,6 +726,7 @@ J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque 
 
 - **Bien attaquer est de loin le plus important.** De bonnes attaques vous apportent du cristal, des crédits et des points de recherche, et c'est ce qui vous fait grandir. Tout le reste de ce guide vous y aide.
 - **Base principale : presque uniquement des accumulateurs avec des centrales.** L'objectif : 4 accumulateurs, de préférence avec 8 centrales chacun, plus les bâtiments pour attaquer et réparer.
+- **Gardez vos bâtiments de réparation à un niveau élevé :** caserne (Nod : Main de Nod), usine d'armement et aérodrome, de préférence toujours un peu au-dessus du centre de commandement. Sur un monde avec moral, c'est l'un des points les plus importants, car c'est ce qui permet d'attaquer en continu.
 - **Bases cash : misez sur le tibérium, le vert**, et sur les crédits. N'investissez pas beaucoup dans la production de cristal, il vient de vos attaques. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
 - N'attaquez pas simplement tout ce qui est à portée. Regardez d'abord ce que cela rapporte et ce que cela coûte.
 - Simulez beaucoup. C'est ainsi que l'on apprend à voir ce qui vaut la peine.
@@ -745,7 +754,7 @@ Ce qu'il faut y mettre :
 
 - **4 accumulateurs, de préférence avec 8 centrales chacun.** C'est l'objectif. Tant qu'il vous manque des emplacements, 2 ou 3 sont une étape tout à fait normale
 - le chantier de construction et le centre de commandement
-- la caserne (Nod : Main de Nod), l'usine d'armement et l'aérodrome, car ils réparent votre armée
+- la caserne (Nod : Main de Nod), l'usine d'armement et l'aérodrome, car ils réparent votre armée. De préférence toujours un peu au-dessus du centre de commandement
 - sur les places restantes, d'autres centrales ou quelques raffineries bien placées
 
 Une astuce pour économiser des emplacements : les accumulateurs peuvent partager des centrales. Si le terrain le permet, 4 accumulateurs de 8 complets tiennent sur 5 cases sur 5 et n'ont besoin que de 21 centrales au lieu de 32 (C = centrale, A = accumulateur). Voici l'objectif :
@@ -930,15 +939,18 @@ Si vous êtes nouveau ou si votre armée est encore petite, commencez de préfé
 
 ### 11. Développer son armée
 
-- Le centre de commandement détermine le niveau maximal de vos unités et le nombre de vos points d'armée. Il peut sans problème avoir de l'avance.
+- Le centre de commandement détermine le niveau maximal de vos unités et le nombre de vos points d'armée.
 - Mieux vaut bien monter quelques types d'unités que vous utilisez tout le temps que tout monter un peu.
 - Les appâts peuvent rester à un niveau bas, ils sont vite réparés.
-- Montez aussi la caserne, l'usine et l'aérodrome, car chaque niveau réduit le temps de réparation. Commencez par le bâtiment dont les unités mettent le plus de temps.
+- **Montez d'abord les bâtiments de réparation, puis le centre de commandement.** La caserne, l'usine d'armement et l'aérodrome devraient de préférence toujours être un peu au-dessus du centre de commandement. Chaque niveau réduit le temps de réparation, et les unités de niveau élevé mettent plus de temps. Si ces bâtiments prennent du retard, votre armée attend au lieu d'attaquer.
+- C'est surtout important sur un monde avec moral comme le nôtre, car les combats à l'avant coûtent beaucoup de temps de réparation.
+- Commencez par le bâtiment dont les unités mettent le plus de temps.
 
 ### 12. Petite liste pour aujourd'hui
 
 - Suis-je en route vers 4 accumulateurs dans ma base principale ?
 - Chaque accumulateur de ma base principale a-t-il 8 centrales, et au moins 7 dans les bases cash ?
+- La caserne, l'usine d'armement et l'aérodrome sont-ils un peu au-dessus de mon centre de commandement ?
 - Mon meilleur silo touche-t-il 4 ou 5 collecteurs ?
 - Ai-je des silos avec seulement 2 ou 3 collecteurs qui pourraient devenir une raffinerie ?
 - Ai-je vraiment besoin de mes bâtiments de défense en ce moment ?
