@@ -220,6 +220,16 @@ If you simulate a lot, you quickly lose track and look at the same targets again
 
 It gets really handy when saved targets are also marked on the world map. TACS did not show that reliably for me, which is why the small extension at the top of this page exists. Every saved target turns yellow. Everything without colour is new or not checked yet, and you see at once when something new appears.
 
+**How to get it running**
+
+1. On a computer, open the [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) in Chrome and click "Add to Chrome". Tick at least TACS and Basescanner AIO in it.
+2. Download the [ZIP of the extension](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) and unpack it to a folder that you will keep.
+3. Open `chrome://extensions`, switch on developer mode at the top right, click "Load unpacked" and choose the folder `Layout-Gedaechtnis`.
+4. Reload the game.
+5. Test it: save a setup for a camp in TACS and go back to the world map. The camp should now be yellow.
+
+If nothing turns yellow, check in the TACS options that marking saved targets is switched on, and reload the game once more.
+
 Tip: also save targets you cannot beat and call them "too strong", for example. Then they are sorted out and you do not start from scratch every time.
 
 ### 10. Forward together: two groups taking turns
@@ -479,6 +489,16 @@ Wer viel simuliert, verliert schnell den Überblick und schaut sich dieselben Zi
 4. Mit „Load“ holt ihr die Aufstellung später wieder zurück.
 
 Richtig praktisch wird es, wenn gespeicherte Ziele auch auf der Weltkarte markiert sind. Bei mir hat TACS das nicht zuverlässig angezeigt, deshalb gibt es die kleine Erweiterung oben auf dieser Seite. Jedes gespeicherte Ziel wird damit gelb. Alles ohne Farbe ist neu oder noch nicht angeschaut, und ihr seht sofort, wenn etwas Neues auftaucht.
+
+**So bringt ihr es zum Laufen**
+
+1. Am Computer in Chrome das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) öffnen und auf „Hinzufügen“ klicken. Darin mindestens TACS und Basescanner AIO anhaken.
+2. Das [ZIP der Erweiterung](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) herunterladen und in einen Ordner entpacken, den ihr behaltet.
+3. `chrome://extensions` öffnen, oben rechts den Entwicklermodus einschalten, „Entpackte Erweiterung laden“ anklicken und den Ordner `Layout-Gedaechtnis` auswählen.
+4. Das Spiel neu laden.
+5. Ausprobieren: In TACS eine Aufstellung für ein Lager speichern und zurück auf die Weltkarte gehen. Das Lager sollte jetzt gelb sein.
+
+Wird nichts gelb, schaut in den Optionen von TACS nach, ob das Markieren gespeicherter Ziele eingeschaltet ist, und ladet das Spiel noch einmal neu.
 
 Tipp: Speichert auch Ziele, die ihr nicht schafft, und nennt sie zum Beispiel „zu stark“. Dann sind sie aussortiert und ihr fangt nicht jedes Mal von vorne an.
 
@@ -741,6 +761,16 @@ Quand on simule beaucoup, on s'y perd vite et on regarde toujours les mêmes cib
 4. « Load » permet de retrouver la formation plus tard.
 
 Cela devient vraiment pratique quand les cibles enregistrées sont aussi marquées sur la carte du monde. Chez moi, TACS ne l'affichait pas de façon fiable, c'est pourquoi il y a la petite extension en haut de cette page. Chaque cible enregistrée devient jaune. Tout ce qui n'a pas de couleur est nouveau ou pas encore regardé, et vous voyez tout de suite quand quelque chose de nouveau apparaît.
+
+**Comment la faire fonctionner**
+
+1. Sur un ordinateur, ouvrez le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) dans Chrome et cliquez sur « Ajouter à Chrome ». Cochez-y au moins TACS et Basescanner AIO.
+2. Téléchargez le [ZIP de l'extension](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) et décompressez-le dans un dossier que vous conserverez.
+3. Ouvrez `chrome://extensions`, activez le mode développeur en haut à droite, cliquez sur « Charger l'extension non empaquetée » et choisissez le dossier `Layout-Gedaechtnis`.
+4. Rechargez le jeu.
+5. Essayez : enregistrez une formation pour un camp dans TACS et revenez à la carte du monde. Le camp devrait maintenant être jaune.
+
+Si rien ne devient jaune, vérifiez dans les options de TACS que le marquage des cibles enregistrées est activé, puis rechargez le jeu encore une fois.
 
 Conseil : enregistrez aussi les cibles que vous n'arrivez pas à battre et appelez-les par exemple « trop fort ». Elles sont alors triées et vous ne recommencez pas à zéro à chaque fois.
 
