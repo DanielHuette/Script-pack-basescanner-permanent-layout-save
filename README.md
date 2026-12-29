@@ -58,7 +58,7 @@ So I wrote down what helped me most in this game. The game itself never tells yo
 - **Cash bases: go for tiberium, the green stuff**, and for credits. Do not invest much in crystal production, your crystal comes from attacks. One good 5-harvester silo, maybe one with 4, plus many refineries.
 - Do not simply shoot everything in range. First look at what it brings and what it costs.
 - Simulate a lot. That is how you develop an eye for what is worth it.
-- Lure defenders away instead of fighting your way through.
+- Lure defenders away instead of fighting your way through. This Ping-Pong with bait units is the core of good shooting, and level 1 units are often enough for it.
 - Attack close by, and if possible finish the target with a single attack (one-hit).
 - The next MCV (your next base) almost always comes first in research.
 
@@ -202,6 +202,14 @@ How to do it:
 6. Send what fits: anti-infantry against infantry, anti-tank against vehicles, rockets and bombers against buildings.
 7. Ammunition is limited in the building area. Every building in front of the Construction Yard costs shots, so pick a lane with little in front of it.
 
+**Ping-Pong with level 1 units**
+
+This back and forth is the core of effective shooting: you pull the defenders from one lane to another with your bait until the path for your main force is clear.
+
+- Level 1 units are often very good at this. With Nod, for example, a level 1 Scorpion or a level 1 Militant Rocket Squad, with GDI a level 1 Predator or a level 1 Missile Squad. The bait does not have to win, it only has to draw the defenders away.
+- Sometimes the bait dies too early and the defenders come back. Then level it up a bit, just enough to survive the damage for as long as you need it.
+- Move the bait back and forth in the simulator: another lane, another wave, another unit. Often one lane further makes all the difference.
+
 ### 8. Simulate a lot, so you develop an eye for it
 
 Simulating costs nothing, no CP and no repair time. Make use of that, even on targets you do not attack in the end. At first you try a lot of things. After a while you see as soon as you open a target whether it can be done, where the path is and which defenders have to go. You only get that eye through practice, and later it saves you time every day.
@@ -269,7 +277,7 @@ If you are new or still have a smaller army, start at the back and help with cle
 
 - The Command Center decides how high your units can go and how many army points you have.
 - Better to raise a few unit types you use all the time than everything a little.
-- Bait units can stay low, they are repaired quickly.
+- Bait units can stay low, often even at level 1, they are repaired quickly. If they die too early while luring, level them up a bit.
 - **Upgrade the repair buildings first, then the Command Center.** Barracks, War Factory and Airfield should ideally always be a touch higher than the Command Center. Every level shortens the repair time, and higher units take longer to repair. If the repair buildings fall behind, your army stands still instead of shooting.
 - This matters most on a world with morale like ours, because fights at the front cost a lot of repair time.
 - Start with the building whose units take longest.
@@ -395,7 +403,7 @@ Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. 
 - **Cash-Basen: auf Tiberium setzen, also das Grüne**, und auf Credits. In Kristallproduktion nicht groß investieren, den Kristall holt ihr euch mit Angriffen. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
 - Nicht einfach alles schießen, was in Reichweite ist. Erst schauen, was es bringt und was es kostet.
 - Viel simulieren. Damit bekommt ihr ein Auge dafür, was sich lohnt.
-- Verteidiger weglocken, statt sich durchzuprügeln.
+- Verteidiger weglocken, statt sich durchzuprügeln. Dieses Ping-Pong mit Ködern ist der Kern vom guten Schießen, und oft reichen dafür schon 1er Einheiten.
 - Nah schießen und möglichst mit einem einzigen Angriff fertig werden (One-Hit).
 - Das nächste MCV (die nächste Basis) hat bei der Forschung fast immer Vorrang.
 
@@ -539,6 +547,14 @@ So geht ihr vor:
 6. Das Passende schicken: Einheiten gegen Infanterie auf Infanterie, Panzerabwehr auf Fahrzeuge, Raketen und Bomber auf Gebäude.
 7. Im Gebäudebereich ist die Munition begrenzt. Jedes Gebäude vor dem Bauhof kostet Schüsse, also möglichst eine Bahn mit wenig davor nehmen.
 
+**Ping-Pong mit 1er Einheiten**
+
+Dieses Hin und Her ist der Kern vom effektiven Schießen: Ihr zieht die Verteidiger mit euren Ködern von einer Bahn auf die andere, bis der Weg für die Hauptmacht frei ist.
+
+- 1er Einheiten können das oft sehr gut. Bei Nod zum Beispiel ein 1er Skorpion oder 1er Raketenmilizen, bei GDI ein 1er Predator oder ein 1er Raketentrupp. Der Köder muss nichts gewinnen, er muss die Verteidiger nur wegziehen.
+- Manchmal fällt der Köder zu früh, und die Verteidiger kommen zurück. Dann levelt ihn ein bisschen hoch, gerade so weit, dass er den Schaden lange genug übersteht.
+- Schiebt die Köder im Simulator hin und her: andere Bahn, andere Welle, andere Einheit. Oft macht schon eine Bahn weiter den ganzen Unterschied.
+
 ### 8. Viel simulieren, damit ihr ein Auge dafür bekommt
 
 Simulieren kostet nichts, keine KP und keine Reparaturzeit. Nutzt das aus, auch bei Zielen, die ihr am Ende gar nicht angreift. Am Anfang probiert man viel herum. Nach einer Weile seht ihr schon beim Öffnen, ob ein Ziel schießbar ist, wo der Weg langgeht und welche Verteidiger weg müssen. Dieses Auge kommt nur durchs Üben, und es spart euch später jeden Tag Zeit.
@@ -606,7 +622,7 @@ Wer neu ist oder noch eine kleinere Armee hat, fängt am besten hinten an und hi
 
 - Die Kommandozentrale bestimmt, wie hoch eure Einheiten werden dürfen und wie viele Armeepunkte ihr habt.
 - Lieber wenige Einheitentypen, die ihr ständig benutzt, richtig hochziehen als alles ein bisschen.
-- Köder dürfen niedrig bleiben, die sind schnell repariert.
+- Köder dürfen niedrig bleiben, oft sogar auf Level 1, die sind schnell repariert. Fallen sie beim Ablenken zu früh, levelt sie ein bisschen hoch.
 - **Erst die Reparaturgebäude hochziehen, dann die Kommandozentrale.** Kaserne, Kriegsfabrik und Flugfeld sollten am besten immer einen Tick höher sein als die Kommandozentrale. Jedes Level verkürzt die Reparaturzeit, und höhere Einheiten brauchen länger. Hinken die Reparaturgebäude hinterher, steht eure Armee still, statt zu schießen.
 - Gerade auf einer Malus-Welt wie unserer ist das mit das Wichtigste, weil die Kämpfe vorne viel Reparaturzeit kosten.
 - Fangt mit dem Gebäude an, dessen Einheiten am längsten brauchen.
@@ -730,7 +746,7 @@ J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque 
 - **Bases cash : misez sur le tibérium, le vert**, et sur les crédits. N'investissez pas beaucoup dans la production de cristal, il vient de vos attaques. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
 - N'attaquez pas simplement tout ce qui est à portée. Regardez d'abord ce que cela rapporte et ce que cela coûte.
 - Simulez beaucoup. C'est ainsi que l'on apprend à voir ce qui vaut la peine.
-- Attirez les défenseurs ailleurs au lieu de passer en force.
+- Attirez les défenseurs ailleurs au lieu de passer en force. Ce ping-pong avec des appâts est la clé pour bien attaquer, et des unités de niveau 1 suffisent souvent.
 - Attaquez près de chez vous et, si possible, terminez la cible en une seule attaque (one-hit).
 - Le prochain MCV (la prochaine base) passe presque toujours en premier dans la recherche.
 
@@ -874,6 +890,14 @@ Comment procéder :
 6. Envoyez ce qui convient : anti-infanterie contre l'infanterie, antichar contre les véhicules, roquettes et bombardiers contre les bâtiments.
 7. Les munitions sont limitées dans la zone des bâtiments. Chaque bâtiment devant le chantier de construction coûte des tirs, choisissez donc un couloir peu encombré.
 
+**Ping-pong avec des unités de niveau 1**
+
+Ce va-et-vient est la clé pour attaquer efficacement : avec vos appâts, vous tirez les défenseurs d'un couloir à l'autre jusqu'à ce que la voie soit libre pour le gros des forces.
+
+- Les unités de niveau 1 y arrivent souvent très bien. Avec le Nod, par exemple, un Scorpion ou des Militants lance-roquettes de niveau 1, avec le GDI un Predator ou une escouade de missiles de niveau 1. L'appât n'a rien à gagner, il doit seulement éloigner les défenseurs.
+- Parfois, l'appât tombe trop tôt et les défenseurs reviennent. Montez-le alors un peu de niveau, juste assez pour qu'il résiste aux dégâts le temps qu'il faut.
+- Déplacez les appâts dans le simulateur : un autre couloir, une autre vague, une autre unité. Souvent, un seul couloir plus loin change tout.
+
 ### 8. Beaucoup simuler pour se faire l'œil
 
 Simuler ne coûte rien, ni PC ni temps de réparation. Profitez-en, même sur des cibles que vous n'attaquerez pas. Au début, on essaie beaucoup de choses. Après un certain temps, vous voyez dès l'ouverture si une cible est faisable, par où passer et quels défenseurs doivent partir. Ce coup d'œil ne vient qu'avec la pratique, et il vous fera ensuite gagner du temps chaque jour.
@@ -941,7 +965,7 @@ Si vous êtes nouveau ou si votre armée est encore petite, commencez de préfé
 
 - Le centre de commandement détermine le niveau maximal de vos unités et le nombre de vos points d'armée.
 - Mieux vaut bien monter quelques types d'unités que vous utilisez tout le temps que tout monter un peu.
-- Les appâts peuvent rester à un niveau bas, ils sont vite réparés.
+- Les appâts peuvent rester à un niveau bas, souvent même au niveau 1, ils sont vite réparés. S'ils tombent trop tôt, montez-les un peu de niveau.
 - **Montez d'abord les bâtiments de réparation, puis le centre de commandement.** La caserne, l'usine d'armement et l'aérodrome devraient de préférence toujours être un peu au-dessus du centre de commandement. Chaque niveau réduit le temps de réparation, et les unités de niveau élevé mettent plus de temps. Si ces bâtiments prennent du retard, votre armée attend au lieu d'attaquer.
 - C'est surtout important sur un monde avec moral comme le nôtre, car les combats à l'avant coûtent beaucoup de temps de réparation.
 - Commencez par le bâtiment dont les unités mettent le plus de temps.
