@@ -58,6 +58,10 @@ The [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-
 | MovableMenuOverlay | Makes windows such as forum and mail movable. |
 | Chat Helper Enhanced Yiannis Mod | Makes it easier to insert coordinates, players and alliances into chat and messages. |
 
+This is how it looks in my settings, just tick the same ones:
+
+![Ticked scripts in the SoO Script Pack](skripte.png)
+
 After ticking the scripts, scroll down in the settings of the pack, click the save button and reload the game.
 
 **Please check this:** as delivered, MaelstromTools collects packages and repairs buildings on its own. Open its preferences in the game and switch off "Autocollect packages", "Autorepair units" and "Autorepair buildings". Also leave the scripts "Auto Repair" and "Base Share" unticked. Things that act on their own can break EA's rules, and Base Share sends data about you to another website.
@@ -68,7 +72,7 @@ After ticking the scripts, scroll down in the settings of the pack, click the sa
 
 Hello everyone,
 
-a few words about me first: I have played on around 100 servers, back then always in the top alliances. After a break of a few years I am back now. I noticed a few things in our bases and fights that can bring a lot with little effort, and I would like to help you with them.
+a few words about me first: I have played on around 100 servers, back then always in the top alliances. After a break of a few years I am back now. I noticed a few things in our bases and fights that can bring a lot with little effort, and I would like to help you with them. If you have a question or are stuck somewhere, feel free to talk to me any time.
 
 So I wrote down what helped me most in this game. The game itself never tells you much of this, you have to find it out first. Pick what suits you and feel free to start with just one thing. Even small changes make a difference quickly.
 
@@ -343,6 +347,10 @@ Das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-
 | MovableMenuOverlay | Macht Fenster wie Forum und Nachrichten verschiebbar. |
 | Chat Helper Enhanced Yiannis Mod | Macht es leichter, Koordinaten, Spieler und Allianzen in Chat und Nachrichten einzufügen. |
 
+So sieht es bei mir in den Einstellungen aus, hakt einfach dieselben an:
+
+![Angehakte Skripte im SoO Script Pack](skripte.png)
+
 Nach dem Anhaken in den Einstellungen des Packs nach unten scrollen, auf den Speichern-Knopf klicken und das Spiel neu laden.
 
 **Bitte einmal nachschauen:** MaelstromTools sammelt im Auslieferungszustand von allein Pakete ein und repariert Gebäude. Öffnet im Spiel die Einstellungen von MaelstromTools und schaltet „Sammle Pakete automatisch“, „Repariere Einheiten automatisch“ und „Repariere Gebäude automatisch“ aus. Auch die Skripte „Auto Repair“ und „Base Share“ bitte nicht anhaken. Was von allein handelt, kann gegen die Spielregeln von EA verstoßen, und Base Share schickt Daten von euch an eine fremde Seite.
@@ -353,7 +361,7 @@ Nach dem Anhaken in den Einstellungen des Packs nach unten scrollen, auf den Spe
 
 Hallo zusammen,
 
-kurz zu mir: Ich habe an die 100 Server gespielt, früher immer in den Top-Allianzen. Nach ein paar Jahren Pause bin ich jetzt wieder zurück. Mir sind bei unseren Basen und Kämpfen ein paar Dinge aufgefallen, die mit wenig Aufwand viel bringen, und dabei möchte ich euch gern helfen.
+kurz zu mir: Ich habe an die 100 Server gespielt, früher immer in den Top-Allianzen. Nach ein paar Jahren Pause bin ich jetzt wieder zurück. Mir sind bei unseren Basen und Kämpfen ein paar Dinge aufgefallen, die mit wenig Aufwand viel bringen, und dabei möchte ich euch gern helfen. Wenn ihr Fragen habt oder irgendwo festhängt, kommt jederzeit gern auf mich zu und sprecht mich an.
 
 Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. Vieles davon sagt einem das Spiel nirgends, das muss man erst einmal herausfinden. Pickt euch raus, was zu euch passt, und fangt ruhig mit einer einzigen Sache an. Schon kleine Umbauten merkt man schnell.
 
@@ -630,6 +638,10 @@ Le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-p
 | MovableMenuOverlay | Rend déplaçables des fenêtres comme le forum et la messagerie. |
 | Chat Helper Enhanced Yiannis Mod | Facilite l'insertion de coordonnées, de joueurs et d'alliances dans le chat et les messages. |
 
+Voici mes réglages, cochez simplement les mêmes :
+
+![Scripts cochés dans le SoO Script Pack](skripte.png)
+
 Après avoir coché les scripts, descendez dans les réglages du pack, cliquez sur le bouton d'enregistrement et rechargez le jeu.
 
 **À vérifier :** par défaut, MaelstromTools collecte les paquets et répare les bâtiments tout seul. Ouvrez ses préférences dans le jeu et désactivez la collecte automatique des paquets ainsi que la réparation automatique des unités et des bâtiments. Ne cochez pas non plus les scripts « Auto Repair » et « Base Share ». Ce qui agit tout seul peut enfreindre les règles d'EA, et Base Share envoie des données sur vous à un autre site.
@@ -640,7 +652,7 @@ Après avoir coché les scripts, descendez dans les réglages du pack, cliquez s
 
 Bonjour à tous,
 
-quelques mots sur moi d'abord : j'ai joué sur une centaine de serveurs, à l'époque toujours dans les meilleures alliances. Après quelques années de pause, me voilà de retour. J'ai remarqué dans nos bases et nos combats quelques points qui peuvent rapporter beaucoup avec peu d'efforts, et j'aimerais vous aider.
+quelques mots sur moi d'abord : j'ai joué sur une centaine de serveurs, à l'époque toujours dans les meilleures alliances. Après quelques années de pause, me voilà de retour. J'ai remarqué dans nos bases et nos combats quelques points qui peuvent rapporter beaucoup avec peu d'efforts, et j'aimerais vous aider. Si vous avez des questions ou si vous êtes bloqués quelque part, n'hésitez pas à venir me parler à tout moment.
 
 J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque rien de tout cela, il faut d'abord le découvrir. Prenez ce qui vous convient et commencez tranquillement par une seule chose. Même de petits changements se remarquent vite.
 
