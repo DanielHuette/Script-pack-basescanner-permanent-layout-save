@@ -10,16 +10,31 @@
 
 ## Start here
 
-**Just want to read the guide?** Simply scroll down. You do not need to download anything and you do not need an account.
+There are three parts. Each one works without the next.
 
-**Want the scripts too?** You need a computer with Chrome. It takes about 5 minutes:
+### Part 1: Read the guide
 
-1. **Install the script pack:** open [this page](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) and click "Add to Chrome".
-2. **Tick the scripts:** click the icon of the pack at the top right of Chrome (it may be hidden behind the puzzle piece). Tick the same scripts as in [this picture](#en-scripts), scroll down and save.
-3. **Download my extension:** [click here](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). A ZIP file is downloaded. Right-click it and choose "Extract all". Keep the unpacked folder.
-4. **Add it to Chrome:** type `chrome://extensions` in the address bar and press Enter. Switch on "Developer mode" at the top right, click "Load unpacked" at the top left and choose the folder `Layout-Gedaechtnis` inside the unpacked folder.
-5. **Reload the game.** Done!
-6. **One more setting:** switch off the automatic functions of MaelstromTools, [as described here](#en-scripts).
+You are already in the right place. [The guide](#en-guide) is on this page, just scroll down.
+
+### Part 2: Install the scripts (recommended)
+
+These are the simulator, the base scanner and more. You need a computer with Chrome.
+
+1. Open [this page in the Chrome Web Store](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) and click "Add to Chrome".
+2. Click the icon of the pack at the top right of Chrome. It may be hidden behind the puzzle piece.
+3. Tick the same scripts as in [this picture](#en-scripts), scroll down and save.
+4. Reload the game and switch off the automatic functions of MaelstromTools, [as described here](#en-scripts).
+
+### Part 3: Add the yellow marking (optional)
+
+This is my own small extension. It colours targets you saved in the simulator yellow on the map. It is not in the Chrome Web Store, so you have to download it here. It needs part 2.
+
+1. [Click here to download](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). You get a ZIP file.
+2. Right-click the file and choose "Extract all". Keep the unpacked folder, Chrome needs it permanently.
+3. Type `chrome://extensions` in the address bar of Chrome and press Enter.
+4. Switch on "Developer mode" at the top right.
+5. Click "Load unpacked" at the top left. Open the unpacked folder and choose the folder `Layout-Gedaechtnis` inside it.
+6. Reload the game. Done!
 
 Stuck somewhere? Just write to me in the game.
 
@@ -314,16 +329,31 @@ Do not delete or move the folder afterwards, Chrome loads the extension from the
 
 ## Hier geht es los
 
-**Ihr wollt nur den Guide lesen?** Dann einfach nach unten scrollen. Ihr müsst nichts herunterladen und braucht kein Konto.
+Es gibt drei Teile. Jeder funktioniert auch ohne den nächsten.
 
-**Ihr wollt auch die Skripte?** Dafür braucht ihr einen Computer mit Chrome. Das dauert etwa 5 Minuten:
+### Teil 1: Guide lesen
 
-1. **Script Pack installieren:** [Diese Seite](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) öffnen und auf „Hinzufügen“ klicken.
-2. **Skripte anhaken:** Oben rechts in Chrome auf das Symbol des Packs klicken (vielleicht steckt es hinter dem Puzzleteil). Dieselben Skripte anhaken wie auf [diesem Bild](#de-skripte), nach unten scrollen und speichern.
-3. **Meine Erweiterung herunterladen:** [Hier klicken](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). Es wird eine ZIP-Datei heruntergeladen. Mit der rechten Maustaste darauf klicken und „Alle extrahieren“ wählen. Den entpackten Ordner behalten.
-4. **In Chrome einfügen:** `chrome://extensions` in die Adresszeile eintippen und Enter drücken. Oben rechts den „Entwicklermodus“ einschalten, oben links auf „Entpackte Erweiterung laden“ klicken und im entpackten Ordner den Ordner `Layout-Gedaechtnis` auswählen.
-5. **Das Spiel neu laden.** Fertig!
-6. **Noch eine Einstellung:** Die Automatik von MaelstromTools ausschalten, [wie hier beschrieben](#de-skripte).
+Dafür seid ihr hier schon richtig. [Der Guide](#de-guide) steht auf dieser Seite, einfach nach unten scrollen.
+
+### Teil 2: Skripte installieren (empfohlen)
+
+Das sind der Simulator, der Basescanner und mehr. Ihr braucht dafür einen Computer mit Chrome.
+
+1. [Diese Seite im Chrome Web Store](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) öffnen und auf „Hinzufügen“ klicken.
+2. Oben rechts in Chrome auf das Symbol des Packs klicken. Vielleicht steckt es hinter dem Puzzleteil.
+3. Dieselben Skripte anhaken wie auf [diesem Bild](#de-skripte), nach unten scrollen und speichern.
+4. Das Spiel neu laden und die Automatik von MaelstromTools ausschalten, [wie hier beschrieben](#de-skripte).
+
+### Teil 3: Gelbe Markierung dazu (freiwillig)
+
+Das ist meine eigene kleine Erweiterung. Sie färbt Ziele, die ihr im Simulator gespeichert habt, auf der Karte gelb. Im Chrome Web Store gibt es sie nicht, deshalb müsst ihr sie hier herunterladen. Teil 2 braucht ihr dafür.
+
+1. [Hier klicken zum Herunterladen](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). Ihr bekommt eine ZIP-Datei.
+2. Mit der rechten Maustaste auf die Datei klicken und „Alle extrahieren“ wählen. Den entpackten Ordner behalten, Chrome braucht ihn dauerhaft.
+3. In Chrome `chrome://extensions` in die Adresszeile eintippen und Enter drücken.
+4. Oben rechts den „Entwicklermodus“ einschalten.
+5. Oben links auf „Entpackte Erweiterung laden“ klicken. Den entpackten Ordner öffnen und darin den Ordner `Layout-Gedaechtnis` auswählen.
+6. Das Spiel neu laden. Fertig!
 
 Ihr hängt irgendwo fest? Schreibt mir einfach im Spiel.
 
@@ -616,16 +646,31 @@ Den Ordner danach nicht löschen oder verschieben, Chrome lädt die Erweiterung 
 
 ## Commencez ici
 
-**Vous voulez seulement lire le guide ?** Faites simplement défiler la page. Vous n'avez rien à télécharger et pas besoin de compte.
+Il y a trois parties. Chacune fonctionne sans la suivante.
 
-**Vous voulez aussi les scripts ?** Il vous faut un ordinateur avec Chrome. Cela prend environ 5 minutes :
+### Partie 1 : lire le guide
 
-1. **Installer le pack de scripts :** ouvrez [cette page](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) et cliquez sur « Ajouter à Chrome ».
-2. **Cocher les scripts :** cliquez sur l'icône du pack en haut à droite de Chrome (elle se cache peut-être derrière la pièce de puzzle). Cochez les mêmes scripts que sur [cette image](#fr-scripts), descendez et enregistrez.
-3. **Télécharger mon extension :** [cliquez ici](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). Un fichier ZIP est téléchargé. Faites un clic droit dessus et choisissez « Extraire tout ». Gardez le dossier décompressé.
-4. **L'ajouter à Chrome :** tapez `chrome://extensions` dans la barre d'adresse et appuyez sur Entrée. Activez le « Mode développeur » en haut à droite, cliquez en haut à gauche sur « Charger l'extension non empaquetée » et choisissez le dossier `Layout-Gedaechtnis` dans le dossier décompressé.
-5. **Rechargez le jeu.** C'est fini !
-6. **Encore un réglage :** désactivez les fonctions automatiques de MaelstromTools, [comme décrit ici](#fr-scripts).
+Vous êtes déjà au bon endroit. [Le guide](#fr-guide) se trouve sur cette page, faites simplement défiler.
+
+### Partie 2 : installer les scripts (recommandé)
+
+Ce sont le simulateur, le scanner de bases et d'autres outils. Il vous faut un ordinateur avec Chrome.
+
+1. Ouvrez [cette page du Chrome Web Store](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) et cliquez sur « Ajouter à Chrome ».
+2. Cliquez sur l'icône du pack en haut à droite de Chrome. Elle se cache peut-être derrière la pièce de puzzle.
+3. Cochez les mêmes scripts que sur [cette image](#fr-scripts), descendez et enregistrez.
+4. Rechargez le jeu et désactivez les fonctions automatiques de MaelstromTools, [comme décrit ici](#fr-scripts).
+
+### Partie 3 : ajouter le marquage jaune (facultatif)
+
+C'est ma propre petite extension. Elle colore en jaune sur la carte les cibles que vous avez enregistrées dans le simulateur. Elle n'est pas dans le Chrome Web Store, il faut donc la télécharger ici. Elle a besoin de la partie 2.
+
+1. [Cliquez ici pour télécharger](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip). Vous recevez un fichier ZIP.
+2. Faites un clic droit sur le fichier et choisissez « Extraire tout ». Gardez le dossier décompressé, Chrome en a besoin en permanence.
+3. Dans Chrome, tapez `chrome://extensions` dans la barre d'adresse et appuyez sur Entrée.
+4. Activez le « Mode développeur » en haut à droite.
+5. Cliquez en haut à gauche sur « Charger l'extension non empaquetée ». Ouvrez le dossier décompressé et choisissez le dossier `Layout-Gedaechtnis` à l'intérieur.
+6. Rechargez le jeu. C'est fini !
 
 Vous êtes bloqué quelque part ? Écrivez-moi simplement dans le jeu.
 
