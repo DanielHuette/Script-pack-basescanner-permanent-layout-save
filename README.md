@@ -204,9 +204,23 @@ How to do it:
 
 **Ping-Pong with level 1 units**
 
-This back and forth is the core of effective shooting: you pull the defenders from one lane to another with your bait until the path for your main force is clear.
+This back and forth is the core of effective shooting: you pull the defenders from one lane to another with your bait until the path for your main force is clear. Level 1 units are often very good at this. The bait does not have to win, it only has to keep the defenders busy.
 
-- Level 1 units are often very good at this. With Nod, for example, a level 1 Scorpion or a level 1 Militant Rocket Squad, with GDI a level 1 Predator or a level 1 Missile Squad. The bait does not have to win, it only has to draw the defenders away.
+- **The most important bait is a level 1 Sniper Team with GDI and a level 1 Confessor with Nod.** They let you steer the enemy infantry. A level 1 Sniper takes forever to destroy anything, and that is exactly the advantage: it keeps pulling units away the whole time.
+- **Range is what makes good bait.** Sniper Team, Confessor, Militant Rocket Squad and Scorpion shoot so far that many defenders cannot reach them, not even diagonally. Defending Snipers and Confessors shoot even further, so watch out for those. The GDI Missile Squad has a shorter range and is hardly worth it as bait.
+- **Put a vehicle behind it.** It also pulls along everything that goes for vehicles. This way you steer infantry and vehicles to one side together.
+- **The same works with a level 1 Militant Rocket Squad from Nod** while it is held up by a building or a barrier, again with a vehicle behind it. The defenders stay away the whole time, and sometimes your aircraft get through freely. Anti-air turrets stay where they are, so check the lane for them first.
+
+This is what it can look like (you attack from bottom to top):
+
+```
+. . . Y .     Y = Construction Yard
+X D D . .     X = building or barrier, D = defenders pulled to the left
+S . . . .     S = level 1 Sniper, Confessor or Nod rocket squad
+V . . . .     V = vehicle behind it
+. . . A A     A = aircraft or main force, one or two waves later
+```
+
 - Sometimes the bait dies too early and the defenders come back. Then level it up a bit, just enough to survive the damage for as long as you need it.
 - Move the bait back and forth in the simulator: another lane, another wave, another unit. Often one lane further makes all the difference.
 
@@ -493,11 +507,11 @@ GDI:
 
 Nod:
 
-1. Raketenmilizen
+1. Militanten-Raketentrupp
 2. Black Hand
 3. Vertigo, so früh wie möglich
 4. MCV für die 2. Basis
-5. Skorpion
+5. Scorpion
 6. MCV für die 3. Basis
 7. Cobra
 8. danach Specter, Avatar und Salamander
@@ -549,9 +563,23 @@ So geht ihr vor:
 
 **Ping-Pong mit 1er Einheiten**
 
-Dieses Hin und Her ist der Kern vom effektiven Schießen: Ihr zieht die Verteidiger mit euren Ködern von einer Bahn auf die andere, bis der Weg für die Hauptmacht frei ist.
+Dieses Hin und Her ist der Kern vom effektiven Schießen: Ihr zieht die Verteidiger mit euren Ködern von einer Bahn auf die andere, bis der Weg für die Hauptmacht frei ist. 1er Einheiten können das oft sehr gut. Der Köder muss nichts gewinnen, er muss die Verteidiger nur beschäftigen.
 
-- 1er Einheiten können das oft sehr gut. Bei Nod zum Beispiel ein 1er Skorpion oder 1er Raketenmilizen, bei GDI ein 1er Predator oder ein 1er Raketentrupp. Der Köder muss nichts gewinnen, er muss die Verteidiger nur wegziehen.
+- **Am wichtigsten sind der 1er Sniper bei GDI und der 1er Bekenner bei Nod.** Damit lenkt ihr die gegnerische Infanterie. Ein 1er Sniper braucht ewig, um etwas zu zerstören, und genau das ist der Vorteil: Er zieht die ganze Zeit Einheiten weg.
+- **Die Reichweite macht den guten Köder.** Sniper, Bekenner, Militanten-Raketentrupp und Scorpion schießen so weit, dass viele Verteidiger sie nicht erreichen, auch nicht schräg rüber. Verteidigende Sniper und Bekenner schießen noch weiter, auf die müsst ihr achten. Der Raketentrupp von GDI hat eine kürzere Reichweite und lohnt sich als Köder kaum.
+- **Hängt ein Fahrzeug dahinter.** Das zieht zusätzlich alles mit, was auf Fahrzeuge geht. So lenkt ihr Infanterie und Fahrzeuge zusammen auf eine Seite.
+- **Dasselbe geht mit einem 1er Militanten-Raketentrupp von Nod**, solange er sich an einem Gebäude oder einer Sperre aufhält, wieder mit einem Fahrzeug dahinter. Die Verteidiger sind dann die ganze Zeit weggezogen, und eure Flieger kommen teilweise frei durch. Flugabwehrtürme bleiben stehen, also vorher schauen, ob welche auf der Bahn sind.
+
+So kann das aussehen (ihr greift von unten nach oben an):
+
+```
+. . . Y .     Y = Bauhof
+X D D . .     X = Gebäude oder Sperre, D = Verteidiger, nach links gezogen
+S . . . .     S = 1er Sniper, Bekenner oder Nod-Raketentrupp
+V . . . .     V = Fahrzeug dahinter
+. . . A A     A = Flieger oder Hauptmacht, ein bis zwei Wellen später
+```
+
 - Manchmal fällt der Köder zu früh, und die Verteidiger kommen zurück. Dann levelt ihn ein bisschen hoch, gerade so weit, dass er den Schaden lange genug übersteht.
 - Schiebt die Köder im Simulator hin und her: andere Bahn, andere Welle, andere Einheit. Oft macht schon eine Bahn weiter den ganzen Unterschied.
 
@@ -836,7 +864,7 @@ GDI :
 
 Nod :
 
-1. Militants lance-roquettes
+1. Militants lance-roquettes (Militant Rocket Squad)
 2. Black Hand
 3. Vertigo, le plus tôt possible
 4. MCV pour la 2e base
@@ -892,9 +920,23 @@ Comment procéder :
 
 **Ping-pong avec des unités de niveau 1**
 
-Ce va-et-vient est la clé pour attaquer efficacement : avec vos appâts, vous tirez les défenseurs d'un couloir à l'autre jusqu'à ce que la voie soit libre pour le gros des forces.
+Ce va-et-vient est la clé pour attaquer efficacement : avec vos appâts, vous tirez les défenseurs d'un couloir à l'autre jusqu'à ce que la voie soit libre pour le gros des forces. Les unités de niveau 1 y arrivent souvent très bien. L'appât n'a rien à gagner, il doit seulement occuper les défenseurs.
 
-- Les unités de niveau 1 y arrivent souvent très bien. Avec le Nod, par exemple, un Scorpion ou des Militants lance-roquettes de niveau 1, avec le GDI un Predator ou une escouade de missiles de niveau 1. L'appât n'a rien à gagner, il doit seulement éloigner les défenseurs.
+- **Les appâts les plus importants sont le Sniper de niveau 1 avec le GDI et le Confesseur (Confessor) de niveau 1 avec le Nod.** Ils vous permettent de diriger l'infanterie ennemie. Un Sniper de niveau 1 met une éternité à détruire quoi que ce soit, et c'est justement l'avantage : il attire des unités pendant tout ce temps.
+- **C'est la portée qui fait un bon appât.** Le Sniper, le Confesseur, les Militants lance-roquettes et le Scorpion tirent si loin que beaucoup de défenseurs ne peuvent pas les atteindre, même en diagonale. Les Snipers et Confesseurs en défense tirent encore plus loin, faites-y attention. L'escouade de missiles du GDI a une portée plus courte et ne vaut guère la peine comme appât.
+- **Placez un véhicule derrière.** Il attire en plus tout ce qui vise les véhicules. Vous dirigez ainsi l'infanterie et les véhicules ensemble d'un seul côté.
+- **Cela marche aussi avec des Militants lance-roquettes de niveau 1 du Nod**, tant qu'ils sont retenus par un bâtiment ou une barrière, là encore avec un véhicule derrière. Les défenseurs restent à l'écart tout ce temps, et vos avions peuvent parfois passer librement. Les tourelles antiaériennes ne bougent pas, vérifiez donc d'abord s'il y en a dans le couloir.
+
+Voici à quoi cela peut ressembler (vous attaquez de bas en haut) :
+
+```
+. . . Y .     Y = chantier de construction
+X D D . .     X = bâtiment ou barrière, D = défenseurs attirés à gauche
+S . . . .     S = Sniper, Confesseur ou lance-roquettes du Nod, niveau 1
+V . . . .     V = véhicule derrière
+. . . A A     A = avions ou gros des forces, une ou deux vagues plus tard
+```
+
 - Parfois, l'appât tombe trop tôt et les défenseurs reviennent. Montez-le alors un peu de niveau, juste assez pour qu'il résiste aux dégâts le temps qu'il faut.
 - Déplacez les appâts dans le simulateur : un autre couloir, une autre vague, une autre unité. Souvent, un seul couloir plus loin change tout.
 
