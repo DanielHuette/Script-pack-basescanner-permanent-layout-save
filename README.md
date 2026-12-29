@@ -42,14 +42,25 @@ The [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-
 
 | Script | What it is good for |
 |---|---|
-| TACS | The simulator. Shows result, loot and repair time before you attack. |
-| Basescanner AIO | Lists targets and layouts around you. Also helps to find a good spot for your next base. |
-| MaelstromTools | Shows, among other things, how long until your next MCV. |
-| Available Loot Summary | Shows the loot of a target when you click it, also per command point. |
-| CnCTAOpt button | Opens a base directly in the planner. |
-| Coordinates button | Pastes the coordinates of a target into the chat. |
+| Infernal wrapper | The base for other scripts and a few fixes. Simply leave it on. |
+| Combat Simulator TACS | The simulator. Shows result, loot and repair time before you attack and saves your setups. |
+| Maelstrom ADDON Basescanner AIO | Lists targets and layouts around you. Also helps to find a good spot for your next base. |
+| MaelstromTools Dev | Shows the loot of a target, also per command point, and how long until your next MCV. Please check the settings below. |
+| Tunnel Info | When you move a base, shows which offense level a tunnel needs. Handy for outpost areas (section 10 of the guide). |
+| The Movement | Simulates how territory changes, for example when a base moves. |
+| Real POI Bonus | Shows what a POI really gains or loses for the alliance. |
+| PvP/PvE Ranking, POI Holding and split base kill score | Shows PvP and PvE ranking and the POIs a player holds in the player window. |
+| Formation Saver | Saves attack formations directly in the attack window. |
+| WarChiefs Upgrade Base/Defense/Army | Upgrades base, defense or army to a chosen level and shows cost and waiting time first. |
+| CnCTAOpt Link | Adds a button that opens a base directly in the planner. |
+| Wavy | Shows details about the attack waves of the Forgotten. Only matters on worlds where they attack. |
+| WarChiefs Sector HUD | Shows which sector you are looking at. |
+| MovableMenuOverlay | Makes windows such as forum and mail movable. |
+| Chat Helper Enhanced Yiannis Mod | Makes it easier to insert coordinates, players and alliances into chat and messages. |
 
-Please leave everything switched off that acts on its own, for example automatic repairing or collecting. That can break EA's rules. "Base Share" sends data about you to another website, so I would leave that off too.
+After ticking the scripts, scroll down in the settings of the pack, click the save button and reload the game.
+
+**Please check this:** as delivered, MaelstromTools collects packages and repairs buildings on its own. Open its preferences in the game and switch off "Autocollect packages", "Autorepair units" and "Autorepair buildings". Also leave the scripts "Auto Repair" and "Base Share" unticked. Things that act on their own can break EA's rules, and Base Share sends data about you to another website.
 
 <a name="en-guide"></a>
 
@@ -222,11 +233,13 @@ It gets really handy when saved targets are also marked on the world map. TACS d
 
 **How to get it running**
 
-1. On a computer, open the [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) in Chrome and click "Add to Chrome". Tick at least TACS and Basescanner AIO in it.
+1. On a computer, open the [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) in Chrome and click "Add to Chrome". Click the icon of the pack, tick the scripts from [the list](#en-scripts), but at least TACS and Basescanner AIO, and save.
 2. Download the [ZIP of the extension](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) and unpack it to a folder that you will keep.
 3. Open `chrome://extensions`, switch on developer mode at the top right, click "Load unpacked" and choose the folder `Layout-Gedaechtnis`.
 4. Reload the game.
 5. Test it: save a setup for a camp in TACS and go back to the world map. The camp should now be yellow.
+
+The "Save" button at the top right of the attack window belongs to the Formation Saver. Only setups saved in TACS turn a target yellow.
 
 If nothing turns yellow, check in the TACS options that marking saved targets is switched on, and reload the game once more.
 
@@ -312,14 +325,25 @@ Das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-
 
 | Skript | Wofür es gut ist |
 |---|---|
-| TACS | Der Simulator. Zeigt vor dem Angriff Ergebnis, Beute und Reparaturzeit. |
-| Basescanner AIO | Listet Ziele und Layouts in der Umgebung auf. Hilft auch bei der Suche nach einem guten Platz für die nächste Basis. |
-| MaelstromTools | Zeigt unter anderem, wie lange es noch bis zum nächsten MCV dauert. |
-| Available Loot Summary | Zeigt beim Anklicken eines Ziels die Beute, auch umgerechnet je Kommandopunkt. |
-| CnCTAOpt-Knopf | Öffnet eine Basis direkt im Planer. |
-| Koordinaten-Knopf | Fügt die Koordinaten eines Ziels in den Chat ein. |
+| Infernal wrapper | Die Grundlage für andere Skripte, dazu ein paar Fehlerbehebungen. Einfach anlassen. |
+| Combat Simulator TACS | Der Simulator. Zeigt vor dem Angriff Ergebnis, Beute und Reparaturzeit und speichert eure Aufstellungen. |
+| Maelstrom ADDON Basescanner AIO | Listet Ziele und Layouts in der Umgebung auf. Hilft auch bei der Suche nach einem guten Platz für die nächste Basis. |
+| MaelstromTools Dev | Zeigt die Beute eines Ziels, auch je Kommandopunkt, und wie lange es noch bis zum nächsten MCV dauert. Bitte die Einstellungen unten beachten. |
+| Tunnel Info | Zeigt beim Verlegen einer Basis, welches Angriffslevel ein Tunnel braucht. Praktisch für Vorpostengebiete (Abschnitt 10 im Guide). |
+| The Movement | Simuliert, wie sich das Gebiet verändert, zum Beispiel wenn eine Basis umzieht. |
+| Real POI Bonus | Zeigt, was ein POI der Allianz wirklich bringt oder kostet. |
+| PvP/PvE Ranking, POI Holding and split base kill score | Zeigt im Spielerfenster die PvP- und PvE-Rangliste und welche POIs ein Spieler hält. |
+| Formation Saver | Speichert Angriffsaufstellungen direkt im Angriffsfenster. |
+| WarChiefs Upgrade Base/Defense/Army | Wertet Basis, Verteidigung oder Armee auf ein gewünschtes Level auf und zeigt vorher Kosten und Wartezeit. |
+| CnCTAOpt Link | Fügt einen Knopf ein, der eine Basis direkt im Planer öffnet. |
+| Wavy | Zeigt Einzelheiten zu den Angriffswellen der Vergessenen. Nur auf Welten wichtig, auf denen sie angreifen. |
+| WarChiefs Sector HUD | Zeigt an, welchen Sektor ihr gerade anschaut. |
+| MovableMenuOverlay | Macht Fenster wie Forum und Nachrichten verschiebbar. |
+| Chat Helper Enhanced Yiannis Mod | Macht es leichter, Koordinaten, Spieler und Allianzen in Chat und Nachrichten einzufügen. |
 
-Lasst bitte alles aus, was von allein handelt, zum Beispiel automatisches Reparieren oder Einsammeln. Das kann gegen die Spielregeln von EA verstoßen. „Base Share“ schickt Daten von euch an eine fremde Seite, das würde ich ebenfalls auslassen.
+Nach dem Anhaken in den Einstellungen des Packs nach unten scrollen, auf den Speichern-Knopf klicken und das Spiel neu laden.
+
+**Bitte einmal nachschauen:** MaelstromTools sammelt im Auslieferungszustand von allein Pakete ein und repariert Gebäude. Öffnet im Spiel die Einstellungen von MaelstromTools und schaltet „Sammle Pakete automatisch“, „Repariere Einheiten automatisch“ und „Repariere Gebäude automatisch“ aus. Auch die Skripte „Auto Repair“ und „Base Share“ bitte nicht anhaken. Was von allein handelt, kann gegen die Spielregeln von EA verstoßen, und Base Share schickt Daten von euch an eine fremde Seite.
 
 <a name="de-guide"></a>
 
@@ -492,11 +516,13 @@ Richtig praktisch wird es, wenn gespeicherte Ziele auch auf der Weltkarte markie
 
 **So bringt ihr es zum Laufen**
 
-1. Am Computer in Chrome das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) öffnen und auf „Hinzufügen“ klicken. Darin mindestens TACS und Basescanner AIO anhaken.
+1. Am Computer in Chrome das [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) öffnen und auf „Hinzufügen“ klicken. Dann auf das Symbol des Packs klicken, die Skripte aus [der Liste](#de-skripte) anhaken, mindestens aber TACS und Basescanner AIO, und speichern.
 2. Das [ZIP der Erweiterung](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) herunterladen und in einen Ordner entpacken, den ihr behaltet.
 3. `chrome://extensions` öffnen, oben rechts den Entwicklermodus einschalten, „Entpackte Erweiterung laden“ anklicken und den Ordner `Layout-Gedaechtnis` auswählen.
 4. Das Spiel neu laden.
 5. Ausprobieren: In TACS eine Aufstellung für ein Lager speichern und zurück auf die Weltkarte gehen. Das Lager sollte jetzt gelb sein.
+
+Der Knopf „Save“ oben rechts im Angriffsfenster gehört zum Formation Saver. Gelb werden nur Ziele, die ihr in TACS gespeichert habt.
 
 Wird nichts gelb, schaut in den Optionen von TACS nach, ob das Markieren gespeicherter Ziele eingeschaltet ist, und ladet das Spiel noch einmal neu.
 
@@ -584,14 +610,25 @@ Le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-p
 
 | Script | À quoi il sert |
 |---|---|
-| TACS | Le simulateur. Affiche le résultat, le butin et le temps de réparation avant l'attaque. |
-| Basescanner AIO | Liste les cibles et les layouts des environs. Aide aussi à trouver un bon emplacement pour la prochaine base. |
-| MaelstromTools | Indique entre autres le temps restant jusqu'au prochain MCV. |
-| Available Loot Summary | Affiche le butin d'une cible quand on clique dessus, aussi par point de commandement. |
-| Bouton CnCTAOpt | Ouvre une base directement dans le planificateur. |
-| Bouton de coordonnées | Insère les coordonnées d'une cible dans le chat. |
+| Infernal wrapper | La base pour d'autres scripts, avec quelques corrections. Laissez-le simplement activé. |
+| Combat Simulator TACS | Le simulateur. Affiche le résultat, le butin et le temps de réparation avant l'attaque et enregistre vos formations. |
+| Maelstrom ADDON Basescanner AIO | Liste les cibles et les layouts des environs. Aide aussi à trouver un bon emplacement pour la prochaine base. |
+| MaelstromTools Dev | Affiche le butin d'une cible, aussi par point de commandement, et le temps restant jusqu'au prochain MCV. Vérifiez les réglages ci-dessous. |
+| Tunnel Info | Lors du déplacement d'une base, indique le niveau d'attaque dont un tunnel a besoin. Pratique pour les zones d'avant-postes (partie 10 du guide). |
+| The Movement | Simule les changements de territoire, par exemple quand une base se déplace. |
+| Real POI Bonus | Affiche ce qu'un POI rapporte ou coûte vraiment à l'alliance. |
+| PvP/PvE Ranking, POI Holding and split base kill score | Affiche dans la fenêtre du joueur le classement PvP et PvE et les POI qu'il détient. |
+| Formation Saver | Enregistre les formations directement dans la fenêtre d'attaque. |
+| WarChiefs Upgrade Base/Defense/Army | Améliore la base, la défense ou l'armée jusqu'au niveau choisi et affiche d'abord le coût et l'attente. |
+| CnCTAOpt Link | Ajoute un bouton qui ouvre une base directement dans le planificateur. |
+| Wavy | Affiche des détails sur les vagues d'attaque des Oubliés. Utile seulement sur les mondes où ils attaquent. |
+| WarChiefs Sector HUD | Indique le secteur que vous regardez. |
+| MovableMenuOverlay | Rend déplaçables des fenêtres comme le forum et la messagerie. |
+| Chat Helper Enhanced Yiannis Mod | Facilite l'insertion de coordonnées, de joueurs et d'alliances dans le chat et les messages. |
 
-Laissez désactivé tout ce qui agit tout seul, par exemple la réparation ou la collecte automatique. Cela peut enfreindre les règles d'EA. « Base Share » envoie des données sur vous à un autre site, je le laisserais désactivé aussi.
+Après avoir coché les scripts, descendez dans les réglages du pack, cliquez sur le bouton d'enregistrement et rechargez le jeu.
+
+**À vérifier :** par défaut, MaelstromTools collecte les paquets et répare les bâtiments tout seul. Ouvrez ses préférences dans le jeu et désactivez la collecte automatique des paquets ainsi que la réparation automatique des unités et des bâtiments. Ne cochez pas non plus les scripts « Auto Repair » et « Base Share ». Ce qui agit tout seul peut enfreindre les règles d'EA, et Base Share envoie des données sur vous à un autre site.
 
 <a name="fr-guide"></a>
 
@@ -764,11 +801,13 @@ Cela devient vraiment pratique quand les cibles enregistrées sont aussi marqué
 
 **Comment la faire fonctionner**
 
-1. Sur un ordinateur, ouvrez le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) dans Chrome et cliquez sur « Ajouter à Chrome ». Cochez-y au moins TACS et Basescanner AIO.
+1. Sur un ordinateur, ouvrez le [SoO Script Pack](https://chromewebstore.google.com/detail/cncta-soo-script-pack/mhohhaneodmbojhibocihibkiiafigkl) dans Chrome et cliquez sur « Ajouter à Chrome ». Cliquez sur l'icône du pack, cochez les scripts de [la liste](#fr-scripts), au minimum TACS et Basescanner AIO, puis enregistrez.
 2. Téléchargez le [ZIP de l'extension](https://github.com/DanielHuette/Script-pack-basescanner-permanent-layout-save/archive/refs/heads/main.zip) et décompressez-le dans un dossier que vous conserverez.
 3. Ouvrez `chrome://extensions`, activez le mode développeur en haut à droite, cliquez sur « Charger l'extension non empaquetée » et choisissez le dossier `Layout-Gedaechtnis`.
 4. Rechargez le jeu.
 5. Essayez : enregistrez une formation pour un camp dans TACS et revenez à la carte du monde. Le camp devrait maintenant être jaune.
+
+Le bouton « Save » en haut à droite de la fenêtre d'attaque appartient au Formation Saver. Seules les formations enregistrées dans TACS rendent une cible jaune.
 
 Si rien ne devient jaune, vérifiez dans les options de TACS que le marquage des cibles enregistrées est activé, puis rechargez le jeu encore une fois.
 
