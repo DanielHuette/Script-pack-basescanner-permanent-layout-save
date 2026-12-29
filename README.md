@@ -53,7 +53,7 @@ So I wrote down what helped me most in this game. The game itself never tells yo
 ### The most important points
 
 - **Shooting well is the most important thing of all.** Good attacks bring you crystal, credits and research points, and that is what makes you grow. Everything else in this guide supports it.
-- **Main base: almost only accumulators with power plants**, plus the buildings for attacking and repairing.
+- **Main base: almost only accumulators with power plants.** The goal is 4 accumulators, ideally each with 8 power plants, plus the buildings for attacking and repairing.
 - **Cash bases: go for tiberium, the green stuff**, and for credits. Do not invest much in crystal production, your crystal comes from attacks. One good 5-harvester silo, maybe one with 4, plus many refineries.
 - Do not simply shoot everything in range. First look at what it brings and what it costs.
 - Simulate a lot. That is how you develop an eye for what is worth it.
@@ -79,12 +79,22 @@ This is where you attack from. Upgrading units costs a lot of power besides crys
 
 What belongs in it:
 
-- 2 to 3 accumulators, ideally each with 8 power plants
+- **4 accumulators, ideally each with 8 power plants.** That is the goal. As long as you do not have enough building slots, 2 or 3 are a normal step on the way
 - Construction Yard and Command Center
 - Barracks (Nod: Hand of Nod), War Factory and Airfield, because they repair your army
 - more power plants or a few well-placed refineries on the remaining slots
 
-A trick that saves building slots: two accumulators can share power plants. That gives you two full 8 accumulators with 13 instead of 16 power plants (P = power plant, A = accumulator):
+A trick that saves building slots: accumulators can share power plants. If the terrain allows it, 4 full 8 accumulators fit into 5 by 5 fields and need only 21 instead of 32 power plants (P = power plant, A = accumulator). This is the goal:
+
+```
+P P P P P
+P A P A P
+P P P P P
+P A P A P
+P P P P P
+```
+
+On the way there, start with the upper half. That is two full 8 accumulators with 13 power plants:
 
 ```
 P P P P P
@@ -92,7 +102,9 @@ P A P A P
 P P P P P
 ```
 
-Upgrade the accumulators first, the power plants can stay much lower. In my base the two 8 accumulators are at level 21 right now and the power plants at 9 to 10.
+If crystal or tiberium fields are in the way, move the rings a little until as many accumulators as possible have 8 power plants.
+
+Upgrade the accumulators first, the power plants can stay much lower. I am still on the way to 4 accumulators myself, because I do not have all building slots yet. Right now I have 3. The two full ones are at level 21, the power plants at 9 to 10.
 
 You can do without defense buildings here as long as nobody attacks you. On our world the Forgotten do not attack player bases. Defense HQ and Defense Facility take up two slots that could hold power plants. If a war is coming or enemy players are close, the defense of course goes back in.
 
@@ -261,6 +273,7 @@ If you are new or still have a smaller army, start at the back and help with cle
 
 ### 12. A small checklist for today
 
+- Am I on the way to 4 accumulators in my main base?
 - Does every accumulator in my main base have 8 power plants, and at least 7 in the cash bases?
 - Does my best silo touch 4 or 5 harvesters?
 - Are there silos with only 2 or 3 harvesters that could become a refinery?
@@ -373,7 +386,7 @@ Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. 
 ### Das Wichtigste in Kürze
 
 - **Gut schießen ist das Allerwichtigste.** Gute Angriffe bringen euch Kristall, Credits und Forschungspunkte, und davon wachst ihr. Alles andere in diesem Guide hilft euch dabei.
-- **Hauptbasis: fast nur Akkus mit Kraftwerken**, dazu die Gebäude zum Angreifen und Reparieren.
+- **Hauptbasis: fast nur Akkus mit Kraftwerken.** Das Ziel sind 4 Akkus, am besten jeder mit 8 Kraftwerken, dazu die Gebäude zum Angreifen und Reparieren.
 - **Cash-Basen: auf Tiberium setzen, also das Grüne**, und auf Credits. In Kristallproduktion nicht groß investieren, den Kristall holt ihr euch mit Angriffen. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
 - Nicht einfach alles schießen, was in Reichweite ist. Erst schauen, was es bringt und was es kostet.
 - Viel simulieren. Damit bekommt ihr ein Auge dafür, was sich lohnt.
@@ -399,12 +412,22 @@ Von hier aus greift ihr an. Einheiten aufzuwerten kostet neben Kristall viel Str
 
 Das gehört hinein:
 
-- 2 bis 3 Akkus, am besten jeder mit 8 Kraftwerken
+- **4 Akkus, am besten jeder mit 8 Kraftwerken.** Das ist das Ziel. Solange euch noch Bauplätze fehlen, sind 2 oder 3 ein ganz normaler Zwischenschritt
 - Bauhof und Kommandozentrale
 - Kaserne (Nod: Hand von Nod), Kriegsfabrik und Flugfeld, denn die reparieren eure Armee
 - auf den übrigen Plätzen weitere Kraftwerke oder ein paar gut liegende Raffinerien
 
-Ein Trick, der Bauplätze spart: Zwei Akkus können sich Kraftwerke teilen. So bekommt ihr zwei volle 8er-Akkus mit 13 statt 16 Kraftwerken (K = Kraftwerk, A = Akku):
+Ein Trick, der Bauplätze spart: Akkus können sich Kraftwerke teilen. Wenn das Gelände es zulässt, passen 4 volle 8er-Akkus in 5 mal 5 Felder und brauchen nur 21 statt 32 Kraftwerke (K = Kraftwerk, A = Akku). Das ist das Ziel:
+
+```
+K K K K K
+K A K A K
+K K K K K
+K A K A K
+K K K K K
+```
+
+Auf dem Weg dahin fangt ihr mit der oberen Hälfte an. Das sind zwei volle 8er-Akkus mit 13 Kraftwerken:
 
 ```
 K K K K K
@@ -412,7 +435,9 @@ K A K A K
 K K K K K
 ```
 
-Beim Ausbauen zuerst die Akkus hochziehen, die Kraftwerke dürfen deutlich niedriger bleiben. Bei mir stehen die beiden 8er-Akkus gerade auf 21 und die Kraftwerke auf 9 bis 10.
+Liegen Kristall- oder Tiberiumfelder im Weg, verschiebt die Ringe ein Stück, bis möglichst viele Akkus 8 Kraftwerke haben.
+
+Beim Ausbauen zuerst die Akkus hochziehen, die Kraftwerke dürfen deutlich niedriger bleiben. Ich bin selbst noch auf dem Weg zu den 4 Akkus, weil mir noch Bauplätze fehlen. Gerade sind es 3. Die beiden vollen stehen auf 21, die Kraftwerke auf 9 bis 10.
 
 Verteidigungsgebäude könnt ihr euch hier sparen, solange euch niemand angreift. Die Vergessenen greifen auf unserer Welt keine Spielerbasen an. Verteidigungszentrale und Verteidigungseinrichtung belegen zwei Plätze, auf denen auch Kraftwerke stehen könnten. Sofern Krieg droht oder feindliche Spieler in der Nähe sind, gehört die Verteidigung natürlich wieder hinein.
 
@@ -581,6 +606,7 @@ Wer neu ist oder noch eine kleinere Armee hat, fängt am besten hinten an und hi
 
 ### 12. Kleine Checkliste für heute
 
+- Bin ich in der Hauptbasis auf dem Weg zu 4 Akkus?
 - Hat jeder Akku in der Hauptbasis 8 Kraftwerke, in den Cash-Basen mindestens 7?
 - Berührt mein bestes Silo 4 oder 5 Sammler?
 - Stehen irgendwo Silos mit nur 2 oder 3 Sammlern, aus denen eine Raffinerie werden könnte?
@@ -691,7 +717,7 @@ J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque 
 ### L'essentiel en bref
 
 - **Bien attaquer est de loin le plus important.** De bonnes attaques vous apportent du cristal, des crédits et des points de recherche, et c'est ce qui vous fait grandir. Tout le reste de ce guide vous y aide.
-- **Base principale : presque uniquement des accumulateurs avec des centrales**, plus les bâtiments pour attaquer et réparer.
+- **Base principale : presque uniquement des accumulateurs avec des centrales.** L'objectif : 4 accumulateurs, de préférence avec 8 centrales chacun, plus les bâtiments pour attaquer et réparer.
 - **Bases cash : misez sur le tibérium, le vert**, et sur les crédits. N'investissez pas beaucoup dans la production de cristal, il vient de vos attaques. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
 - N'attaquez pas simplement tout ce qui est à portée. Regardez d'abord ce que cela rapporte et ce que cela coûte.
 - Simulez beaucoup. C'est ainsi que l'on apprend à voir ce qui vaut la peine.
@@ -717,12 +743,22 @@ C'est d'ici que vous attaquez. Améliorer les unités coûte beaucoup d'énergie
 
 Ce qu'il faut y mettre :
 
-- 2 à 3 accumulateurs, de préférence avec 8 centrales chacun
+- **4 accumulateurs, de préférence avec 8 centrales chacun.** C'est l'objectif. Tant qu'il vous manque des emplacements, 2 ou 3 sont une étape tout à fait normale
 - le chantier de construction et le centre de commandement
 - la caserne (Nod : Main de Nod), l'usine d'armement et l'aérodrome, car ils réparent votre armée
 - sur les places restantes, d'autres centrales ou quelques raffineries bien placées
 
-Une astuce pour économiser des emplacements : deux accumulateurs peuvent partager des centrales. Vous obtenez ainsi deux accumulateurs de 8 complets avec 13 centrales au lieu de 16 (C = centrale, A = accumulateur) :
+Une astuce pour économiser des emplacements : les accumulateurs peuvent partager des centrales. Si le terrain le permet, 4 accumulateurs de 8 complets tiennent sur 5 cases sur 5 et n'ont besoin que de 21 centrales au lieu de 32 (C = centrale, A = accumulateur). Voici l'objectif :
+
+```
+C C C C C
+C A C A C
+C C C C C
+C A C A C
+C C C C C
+```
+
+En chemin, commencez par la moitié supérieure. Cela fait deux accumulateurs de 8 complets avec 13 centrales :
 
 ```
 C C C C C
@@ -730,7 +766,9 @@ C A C A C
 C C C C C
 ```
 
-Améliorez d'abord les accumulateurs, les centrales peuvent rester nettement plus bas. Chez moi, les deux accumulateurs de 8 sont actuellement au niveau 21 et les centrales aux niveaux 9 à 10.
+Si des champs de cristal ou de tibérium gênent, décalez un peu les anneaux jusqu'à ce que le plus d'accumulateurs possible aient 8 centrales.
+
+Améliorez d'abord les accumulateurs, les centrales peuvent rester nettement plus bas. Je suis moi-même encore en route vers les 4 accumulateurs, car il me manque des emplacements. J'en ai 3 pour l'instant. Les deux complets sont au niveau 21, les centrales aux niveaux 9 à 10.
 
 Vous pouvez vous passer de bâtiments de défense ici tant que personne ne vous attaque. Sur notre monde, les Oubliés n'attaquent pas les bases des joueurs. Le QG de défense et l'installation de défense occupent deux places qui pourraient accueillir des centrales. Si une guerre menace ou si des joueurs ennemis sont proches, il faut bien sûr remettre la défense.
 
@@ -899,6 +937,7 @@ Si vous êtes nouveau ou si votre armée est encore petite, commencez de préfé
 
 ### 12. Petite liste pour aujourd'hui
 
+- Suis-je en route vers 4 accumulateurs dans ma base principale ?
 - Chaque accumulateur de ma base principale a-t-il 8 centrales, et au moins 7 dans les bases cash ?
 - Mon meilleur silo touche-t-il 4 ou 5 collecteurs ?
 - Ai-je des silos avec seulement 2 ou 3 collecteurs qui pourraient devenir une raffinerie ?
