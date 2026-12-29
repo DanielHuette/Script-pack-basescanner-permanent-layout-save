@@ -52,8 +52,9 @@ So I wrote down what helped me most in this game. The game itself never tells yo
 
 ### The most important points
 
-- Main base: power and offense. Accumulators with 8 power plants around them.
-- Cash bases: tiberium and credits. One good 5-harvester silo, maybe one with 4, plus many refineries.
+- **Shooting well is the most important thing of all.** Good attacks bring you crystal, credits and research points, and that is what makes you grow. Everything else in this guide supports it.
+- **Main base: almost only accumulators with power plants**, plus the buildings for attacking and repairing.
+- **Cash bases: go for tiberium, the green stuff**, and for credits. Do not invest much in crystal production, your crystal comes from attacks. One good 5-harvester silo, maybe one with 4, plus many refineries.
 - Do not simply shoot everything in range. First look at what it brings and what it costs.
 - Simulate a lot. That is how you develop an eye for what is worth it.
 - Lure defenders away instead of fighting your way through.
@@ -74,7 +75,7 @@ So a "5 silo" is a silo touching 5 harvesters. An "8 accumulator" has 8 power pl
 
 ### 2. The main base
 
-This is where you attack from. Upgrading units costs a lot of power besides crystal, so everything here is about power.
+This is where you attack from. Upgrading units costs a lot of power besides crystal, so everything here is about power. This base consists almost only of accumulators and power plants, plus the buildings your army needs.
 
 What belongs in it:
 
@@ -101,7 +102,7 @@ These bases earn the credits and tiberium for everything else.
 
 - Silos: a few really good ones beat many average ones. One 5 silo is often enough, maybe plus a 4. If the fields allow it, one 5 and two 4s work as well.
 - Why: for the same cost, a 5 silo brings two and a half times as much as a 2 silo. A silo with only 2 or 3 harvesters usually takes the place of a refinery.
-- Harvesters: first on the tiberium fields next to the silo. Much of your crystal comes from attacks.
+- Harvesters: on the tiberium fields next to the silo. You can mostly leave the blue crystal fields alone. You get your crystal from attacks, and the building slots are worth more for tiberium and refineries.
 - Refineries: on the free slots with as many tiberium fields as possible next to them and one power plant as a neighbour. Credits are often what holds up the next base, so build plenty.
 - Power: one accumulator is enough, and 7 power plants will do here.
 - Keep the Command Center low and leave out Barracks, War Factory and Airfield. You attack from the main base anyway.
@@ -169,7 +170,7 @@ A few numbers:
 
 ### 7. Fighting: lure instead of brute force
 
-This is where most of the potential is, and it is the most fun.
+This is the heart of the game. If you shoot well, you grow faster than with any building upgrade. It is where most of the potential is, and it is the most fun.
 
 The basic idea: when the Construction Yard falls, the whole target is destroyed. So you do not have to beat everything, you only need a clear path to it.
 
@@ -371,8 +372,9 @@ Deshalb habe ich euch aufgeschrieben, was mir im Spiel am meisten gebracht hat. 
 
 ### Das Wichtigste in Kürze
 
-- Hauptbasis: Strom und Angriff. Akkus mit 8 Kraftwerken drumherum.
-- Cash-Basen: Tiberium und Credits. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
+- **Gut schießen ist das Allerwichtigste.** Gute Angriffe bringen euch Kristall, Credits und Forschungspunkte, und davon wachst ihr. Alles andere in diesem Guide hilft euch dabei.
+- **Hauptbasis: fast nur Akkus mit Kraftwerken**, dazu die Gebäude zum Angreifen und Reparieren.
+- **Cash-Basen: auf Tiberium setzen, also das Grüne**, und auf Credits. In Kristallproduktion nicht groß investieren, den Kristall holt ihr euch mit Angriffen. Ein gutes 5er-Silo, eventuell noch ein 4er, dazu viele Raffinerien.
 - Nicht einfach alles schießen, was in Reichweite ist. Erst schauen, was es bringt und was es kostet.
 - Viel simulieren. Damit bekommt ihr ein Auge dafür, was sich lohnt.
 - Verteidiger weglocken, statt sich durchzuprügeln.
@@ -393,7 +395,7 @@ Ein „5er-Silo“ ist also ein Silo, das 5 Sammler berührt. Ein „8er-Akku“
 
 ### 2. Die Hauptbasis
 
-Von hier aus greift ihr an. Einheiten aufzuwerten kostet neben Kristall viel Strom, deshalb dreht sich hier alles um Strom.
+Von hier aus greift ihr an. Einheiten aufzuwerten kostet neben Kristall viel Strom, deshalb dreht sich hier alles um Strom. Die Basis besteht fast nur aus Akkus und Kraftwerken, dazu kommen die Gebäude, die eure Armee braucht.
 
 Das gehört hinein:
 
@@ -420,7 +422,7 @@ Diese Basen verdienen das Geld und das Tiberium für alles andere.
 
 - Silos: Lieber wenige richtig gute als viele mittelmäßige. Ein 5er reicht oft, dazu eventuell ein 4er. Wenn die Felder es hergeben, gehen auch ein 5er und zwei 4er.
 - Warum das so ist: Bei gleichen Kosten bringt ein 5er-Silo zweieinhalbmal so viel wie ein 2er. Ein 2er- oder 3er-Silo nimmt meistens einer Raffinerie den Platz weg.
-- Sammler: zuerst auf die Tiberiumfelder, die am Silo liegen. Kristall kommt zum großen Teil aus den Angriffen.
+- Sammler: auf die grünen Tiberiumfelder, die am Silo liegen. Die blauen Kristallfelder könnt ihr weitgehend liegen lassen. Den Kristall holt ihr euch mit Angriffen, und die Bauplätze sind für Tiberium und Raffinerien besser genutzt.
 - Raffinerien: auf die freien Plätze mit möglichst vielen Tiberiumfeldern daneben und einem Kraftwerk als Nachbar. Credits sind oft der Engpass für die nächste Basis, also ruhig viele bauen.
 - Strom: Ein Akku reicht, hier genügen auch 7 Kraftwerke.
 - Kommandozentrale niedrig lassen, Kaserne, Fabrik und Flugfeld weglassen. Angegriffen wird ja aus der Hauptbasis.
@@ -488,7 +490,7 @@ Ein paar Zahlen dazu:
 
 ### 7. Kämpfen: ablenken statt durchprügeln
 
-Hier steckt das größte Potenzial, und es macht am meisten Spaß.
+Das ist das Herzstück im Spiel. Wer gut schießt, wächst schneller als mit jedem Gebäudeausbau. Hier steckt das größte Potenzial, und es macht am meisten Spaß.
 
 Der Grundgedanke: Fällt der Bauhof, ist das ganze Ziel zerstört. Ihr müsst also nicht alles besiegen, ihr braucht nur einen freien Weg dorthin.
 
@@ -688,8 +690,9 @@ J'ai donc noté ce qui m'a le plus aidé dans ce jeu. Le jeu n'explique presque 
 
 ### L'essentiel en bref
 
-- Base principale : énergie et attaque. Des accumulateurs entourés de 8 centrales.
-- Bases cash : tibérium et crédits. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
+- **Bien attaquer est de loin le plus important.** De bonnes attaques vous apportent du cristal, des crédits et des points de recherche, et c'est ce qui vous fait grandir. Tout le reste de ce guide vous y aide.
+- **Base principale : presque uniquement des accumulateurs avec des centrales**, plus les bâtiments pour attaquer et réparer.
+- **Bases cash : misez sur le tibérium, le vert**, et sur les crédits. N'investissez pas beaucoup dans la production de cristal, il vient de vos attaques. Un bon silo à 5 collecteurs, éventuellement un autre à 4, et beaucoup de raffineries.
 - N'attaquez pas simplement tout ce qui est à portée. Regardez d'abord ce que cela rapporte et ce que cela coûte.
 - Simulez beaucoup. C'est ainsi que l'on apprend à voir ce qui vaut la peine.
 - Attirez les défenseurs ailleurs au lieu de passer en force.
@@ -710,7 +713,7 @@ Un « silo de 5 » est donc un silo qui touche 5 collecteurs. Un « accumulateur
 
 ### 2. La base principale
 
-C'est d'ici que vous attaquez. Améliorer les unités coûte beaucoup d'énergie en plus du cristal, donc tout tourne ici autour de l'énergie.
+C'est d'ici que vous attaquez. Améliorer les unités coûte beaucoup d'énergie en plus du cristal, donc tout tourne ici autour de l'énergie. Cette base se compose presque uniquement d'accumulateurs et de centrales, plus les bâtiments dont votre armée a besoin.
 
 Ce qu'il faut y mettre :
 
@@ -737,7 +740,7 @@ Ces bases gagnent les crédits et le tibérium pour tout le reste.
 
 - Silos : mieux vaut quelques très bons silos que beaucoup de moyens. Un silo de 5 suffit souvent, éventuellement avec un silo de 4. Si les champs le permettent, un de 5 et deux de 4 vont aussi.
 - Pourquoi : à coût égal, un silo de 5 rapporte deux fois et demie plus qu'un silo de 2. Un silo avec seulement 2 ou 3 collecteurs prend le plus souvent la place d'une raffinerie.
-- Collecteurs : d'abord sur les champs de tibérium à côté du silo. Une grande partie du cristal vient des attaques.
+- Collecteurs : sur les champs de tibérium verts à côté du silo. Vous pouvez en grande partie laisser les champs de cristal bleus. Le cristal vient de vos attaques, et les emplacements sont mieux utilisés pour le tibérium et les raffineries.
 - Raffineries : sur les places libres avec le plus de champs de tibérium autour et une centrale comme voisine. Les crédits freinent souvent la prochaine base, alors construisez-en beaucoup.
 - Énergie : un accumulateur suffit, et 7 centrales suffisent ici.
 - Gardez le centre de commandement à un niveau bas et laissez de côté la caserne, l'usine et l'aérodrome. On attaque de toute façon depuis la base principale.
@@ -805,7 +808,7 @@ Quelques chiffres :
 
 ### 7. Combattre : attirer au lieu de forcer
 
-C'est ici qu'il y a le plus à gagner, et c'est aussi le plus amusant.
+C'est le cœur du jeu. Qui attaque bien grandit plus vite qu'avec n'importe quelle amélioration de bâtiment. C'est ici qu'il y a le plus à gagner, et c'est aussi le plus amusant.
 
 L'idée de base : quand le chantier de construction tombe, toute la cible est détruite. Vous n'avez donc pas besoin de tout battre, il vous faut seulement un chemin libre jusqu'à lui.
 
